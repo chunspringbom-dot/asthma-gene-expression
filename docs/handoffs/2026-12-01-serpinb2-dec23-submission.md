@@ -1,6 +1,6 @@
 # Asthma capstone handoff · December 1, 2026
 
-**Final submission: December 23, 2026 (Korea time).** Aim to finish the English report and PDF by December 20, with December 21–22 available for corrections. SAT remains the priority through December 6.
+**Final submission: December 23, 2026 (Korea time).** Aim to finish the English report, PDF, and five-minute presentation by December 20, with December 21–22 available for corrections and rehearsal. SAT remains the priority through December 6.
 
 ## Research question
 
@@ -20,17 +20,24 @@ The negative estimate in GSE89809 moved toward zero after restriction to severe 
 
 ACQ 2.0 cases can motivate the question in the introduction. The full ACQ range provides the main evidence. Existing treatment and inflammatory phenotype tables are optional appendix material.
 
+## Presentation and verification update
+
+- [Six-slide English presentation draft](../presentation/serpinb2-presentation.html) and [Korean rehearsal notes with English speaking prompts](../presentation/serpinb2-speaker-notes.md).
+- Recalculated the group counts, correlations, and intervals from the committed analysis table. The 38 brushing records include 14 mild, 13 moderate, and 11 severe cases. The biopsy series describes 47 severe asthma cases, with 42 retained by the numeric ACQ filter.
+- The source records confirm the tissue labels. Keep exact ACQ version and timing open pending the original methods or supplements. Re-extraction from all original GEO inputs remains pending.
+- The student should explain the question, the three comparison groups, the full-cohort negative correlation, and the uncertainty in severe asthma without reading a script. Record only the research contributions each person or tool completed.
+
 ## Scope and schedule
 
 | Dates | Deliverable |
 |---|---|
-| Dec 7–10 | Check cohort counts, tissue labels, ACQ version and timing, and result labels against source records. Record unresolved details as limitations. |
-| Dec 11–15 | Draft English Methods and Results using the existing correlation table and scatterplot. |
-| Dec 16–18 | Have the student explain the full cohort and severe subset comparison in their own words. Use that interpretation in Discussion and Conclusion. |
-| Dec 19–20 | Finalize the English report, references and contribution statement. Export the PDF and check repository links. |
+| Dec 7–10 | Finish source verification for ACQ version and timing. Check the original extraction where possible and document unresolved details. |
+| Dec 11–15 | Revise the English Methods and Results draft and practice explaining slides 1–4. |
+| Dec 16–18 | Rehearse the five-minute talk and answer follow-up questions without notes. Use the student’s explanation in Discussion and Conclusion. |
+| Dec 19–20 | Finalize the English report, presentation, references, and contribution statement. Export the report PDF and check repository links. |
 | Dec 21–23 | Use Dec 21–22 for corrections. Submit Dec 23. |
 
-A third cohort, additional genes, causal treatment models, and new subgroup analyses are deferred. The final report and PDF are pending.
+A third cohort, additional genes, causal treatment models, and new subgroup analyses are deferred. The final report, report PDF, and student rehearsal are pending.
 
 ## Open these files first
 
@@ -40,4 +47,4 @@ A third cohort, additional genes, causal treatment models, and new subgroup anal
 
 ## Resume prompt
 
-> Continue my asthma capstone from this handoff and roadmap v1.5. The submission deadline is December 23. Use the two existing SERPINB2 cohorts and start by checking sample counts, tissue labels, ACQ metadata, and the results table. Then help me draft the English Methods and Results. Explain the evidence to me in Korean so I can write my own interpretation.
+> Continue my asthma capstone from this handoff and roadmap v1.5. The submission deadline is December 23. Use the existing slide draft and rehearsal notes. Finish checking ACQ metadata and help me explain the full cohort and severe asthma findings in my own words. Use that interpretation to finish the English report and presentation.
