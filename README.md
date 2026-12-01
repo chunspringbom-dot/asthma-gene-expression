@@ -2,12 +2,12 @@
 
 A student-led, AI-assisted bioinformatics capstone investigating airway epithelial gene-expression differences in asthma using publicly available data.
 
-> **Status (2026-11-25)** The student selected the within-asthma ACQ and type 2 expression question. GSE89809 feasibility and the scoring protocol are under review. Original analysis is pending.
+> **December 1, 2026** · [SERPINB2 analyses, figure and downloads](results/2026-12-01-serpinb2/README.md) · [Current research question](docs/decisions/DECISION-2026-12-01-serpinb2.md)
 
 ## Start here
 
-- [Active roadmap v1.3](docs/PROJECT_ROADMAP.md) — evidence-first workflow, schedule and verification gates.
-- [Latest research handoff — Nov 25](docs/handoffs/2026-11-25-asthma-control-and-type-2-expression.md) — scope decision and patient-level data audit.
+- [Active roadmap v1.4](docs/PROJECT_ROADMAP.md) — evidence-first workflow, schedule and verification gates.
+- [November scope handoff — Nov 25](docs/handoffs/2026-11-25-asthma-control-and-type-2-expression.md) — scope decision and patient-level data audit.
 - [Q9 student investigation](research/student-investigations/2026-11-24-q9-th2-low-asthma.md) — tentative hypothesis, proposed comparison, and next checkpoint.
 - [Initial literature evidence matrix](research/literature/2026-11-24-initial-evidence-matrix.md) · [Guided learning checkpoint](research/paper-notes/2026-11-24-guided-methods-results-discussion.md)
 - [Earlier workflow handoff](docs/handoffs/2026-11-24-ai-assisted-research-workflow.md) · [Initial literature handoff](docs/handoffs/2026-11-24-initial-literature-evidence.md)
@@ -16,7 +16,7 @@ A student-led, AI-assisted bioinformatics capstone investigating airway epitheli
 - [Project charter](docs/PROJECT_CHARTER.md) · [Changelog](docs/PROJECT_CHANGELOG.md) · [Handoff rules](docs/SESSION_HANDOFF_RULES.md)
 - [Archived v1.0](docs/archive/PROJECT_ROADMAP_v1.0_2026-10-13.md) · [Archived v1.1](docs/archive/PROJECT_ROADMAP_v1.1_2026-10-26.md) · [Nov 4 revision snapshot](docs/archive/ASTHMA_ROADMAP_REVISION_2026-11-04.md)
 
-## Working research question
+## November research question
 
 Among patients with asthma, how closely does asthma control (ACQ) track a predefined type 2 gene-expression score in airway epithelial cells? How much does the expression score vary among patients with similar ACQ scores? The first candidate is [GSE89809](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89809). [Decision and rationale](docs/decisions/DECISION-2026-11-25-asthma-control.md).
 
