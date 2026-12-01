@@ -1,0 +1,2 @@
+# December 23 submission decision
+The student reported a December 23, 2026 deadline. Finish the exploratory two-cohort SERPINB2 report using the existing results. Keep severity restriction as the main sensitivity analysis. Move treatment and phenotype summaries to an optional appendix. Defer new cohorts, gene discovery, treatment-effect models and additional subgroup estimates. See the [active schedule](../PROJECT_ROADMAP.md).
