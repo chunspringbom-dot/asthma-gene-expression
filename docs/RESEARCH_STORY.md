@@ -1,0 +1,34 @@
+# How the asthma project came to focus on SERPINB2
+
+English · [한국어](RESEARCH_STORY_KO.md)
+
+## How the question changed
+
+In October, the student planned to compare gene expression in airway cells from people with asthma and healthy volunteers. While assessing GSE67472, the student asked what repeating a known comparison could teach them. The work at this stage consisted of checking the dataset and choosing a research direction. [Initial feasibility review](../Remnant/research/initial-dataset-feasibility-review.md)
+
+A paper on an asthma-associated inflammatory pattern in people with COPD drew the student's attention to differences among patients who share a diagnosis. On November 24, the student proposed comparing Th2-high and Th2-low asthma and examining how gene expression relates to lung function, measured by FEV₁. [Student hypothesis and feedback](../Remnant/research/student-investigations/2026-11-24-q9-th2-low-asthma.md)
+
+On November 25, the student narrowed the question further. Do people with similar asthma symptoms also show similar airway inflammation? Ranking differences across diseases or evaluating clinicians' judgments would require other kinds of evidence. Public asthma records paired an Asthma Control Questionnaire (ACQ) score with airway gene expression for individual patients, making it possible to examine those two measurements together. [Question and rationale](../research/student-investigations/2026-11-25-classification-question.md)
+
+In December, the project focused on one candidate gene, SERPINB2. The first question was whether its association with recent asthma control persisted after accounting for recorded severity. A separate trial supplied data for a second question. How did expression change after inhaled fluticasone compared with placebo? [Why SERPINB2 was selected](decisions/DECISION-2026-12-01-serpinb2.md)
+
+## What the analyses showed
+
+**Why analyze the same 38 people twice?** Across all 38 participants in GSE89809, higher ACQ scores tended to accompany lower SERPINB2 expression (Spearman correlation −0.536). For the second calculation, each participant's ACQ rank and expression rank were centered on the corresponding mean ranks for their severity group. The correlation weakened to −0.310 (95% interval −0.569 to +0.022). Differences among severity groups may account for part of the overall association. The original study supplied the severity categories. ACQ measured recent asthma control. [Severity analysis](../results/2026-12-01-serpinb2/severity-check.md)
+
+**Did the pattern carry over to another cohort?** The estimated correlation was +0.29 across 42 severe asthma biopsy records in GSE143303 and −0.03 in the 11 severe cases from the first cohort. Both estimates were uncertain. Differences in tissue sampling and eligibility also limit what their signs can tell us about severe asthma. [Comparison of severity criteria](research/2026-12-02-severity-comparability.md)
+
+**What did the drug trial measure?** In GSE4302, each participant's baseline expression was subtracted from their expression one week later. The mean change was −1.324 log₂ units among 19 participants who received fluticasone and +0.208 among 13 who received placebo. The larger decline with fluticasone reproduced the direction previously reported from the same trial. Linked individual changes in ACQ and lung function were unavailable, leaving open whether the expression change predicts symptom improvement. [Paired results and code](../results/2026-12-02-gse4302-serpinb2/README.md)
+
+## Where to find the evidence
+
+| Location | Contents |
+|---|---|
+| [Research](../research) | The student's question and the rationale for analyzing ACQ and SERPINB2 |
+| [Decisions](decisions) and [research reviews](research) | Gene selection, submission scope, severity criteria, and prior studies |
+| [Results](../results) | December 1 correlation tables, figure, and code, followed by the December 2 paired trial analysis |
+| [Reports](reports) and [presentation](presentation) | November classroom progress report, five-minute slide draft, and speaker notes |
+| [Current handoff](handoffs/2026-12-02-serpinb2-analysis-to-presentation.md), [roadmap](PROJECT_ROADMAP.md), and [changelog](PROJECT_CHANGELOG.md) | Next steps, deadlines, and the history of research decisions |
+| [Remnant](../Remnant/README.md) | Earlier proposals, plans, handoffs, and learning records |
+
+The student proposed questions and chose the research direction. AI assisted with code, statistical calculations, and drafts. As of December 2, the remaining work included repeating the analysis 38 times with one person omitted each time, recording the student's own interpretation, and finishing the English report, PDF, and presentation.

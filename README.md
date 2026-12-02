@@ -1,6 +1,8 @@
 # Asthma Gene Expression Capstone
 
-How closely does airway SERPINB2 expression track recent asthma control, and how does it change after a week of inhaled fluticasone? This student-led, AI-assisted capstone reanalyzes three public asthma datasets. [한국어 연구 이야기와 파일 안내](docs/RESEARCH_STORY_KO.md)
+How closely does airway SERPINB2 expression track recent asthma control, and how does it change after a week of inhaled fluticasone? This student-led, AI-assisted capstone reanalyzes three public asthma datasets.
+
+[Research story and repository guide](docs/RESEARCH_STORY.md) · [한국어 연구 이야기와 파일 안내](docs/RESEARCH_STORY_KO.md)
 
 ## Findings
 

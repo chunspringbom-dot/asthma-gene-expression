@@ -24,7 +24,7 @@ This is an **event timeline**, not a list of claimed scientific achievements. Ea
 | **2026-12-01** | Selected exploratory SERPINB2 follow-up, regenerated primary outputs and examined steroid and phenotype strata. | [Decision](decisions/DECISION-2026-12-01-serpinb2.md), [results](../results/2026-12-01-serpinb2/README.md), [roadmap v1.4](PROJECT_ROADMAP.md) | Analyses completed. Interpretation and report pending. |
 | **2026-12-01** | Advanced submission to Dec 23 and froze two-cohort scope. | [Deadline decision](decisions/DECISION-2026-12-01-dec23-submission.md), [roadmap v1.5](PROJECT_ROADMAP.md) | Schedule revised; final report pending. |
 | **2026-12-02** | Student requested more research before rehearsals. Reanalyzed the same 38 brushing samples after accounting for recorded severity. | [Methods, results and reproducible script](../results/2026-12-01-serpinb2/severity-check.md) | Exploratory analysis completed. Independent verification and student interpretation pending. |
-| **2026-12-02** | Completed the paired GSE4302 expression comparison and organized earlier project directions in Remnant. | [Trial results](../results/2026-12-02-gse4302-serpinb2/README.md), [research story](RESEARCH_STORY_KO.md), [archive index](../Remnant/README.md) | Leave-one-out check and final materials pending. |
+| **2026-12-02** | Completed the paired GSE4302 expression comparison and organized earlier project directions in Remnant. | [Trial results](../results/2026-12-02-gse4302-serpinb2/README.md), [research story](RESEARCH_STORY.md), [archive index](../Remnant/README.md) | Leave-one-out check and final materials pending. |
 
 ## November 4, 2026 — Asthma-only roadmap correction
 
