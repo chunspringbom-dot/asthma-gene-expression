@@ -4,10 +4,10 @@
 **Session goal:** Preserve the student's actual Abstract understanding, provide a reliable map of the Christenson et al. (2015) article, distinguish it from GSE67472, adopt a more useful source-verifying learning workflow, and reschedule the capstone around the SAT postponed to **2026-12-05**.  
 **Status:** This **documentation/plan revision** is completed; original study review is partial; research design/analysis remain provisional.  
 **Repository:** https://github.com/chunspringbom-dot/asthma-gene-expression  
-**Active roadmap:** [v1.1](../PROJECT_ROADMAP.md)  
+**Active roadmap:** [v1.1](../../../docs/PROJECT_ROADMAP.md)
 **Historical roadmap:** [v1.0 archive](../archive/PROJECT_ROADMAP_v1.0_2026-10-13.md)  
 **Decision record:** [DECISION-2026-10-26](../decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md)  
-**Chronology:** [Project Changelog](../PROJECT_CHANGELOG.md)
+**Chronology:** [Project Changelog](../../../docs/PROJECT_CHANGELOG.md)
 
 ## 1. Source of truth: what is paper, data, and student research?
 
@@ -86,7 +86,7 @@ A full student Methods/Results review, sample inventory, and GEO2R output **are 
 
 No automatic promise of a finished scientific result by Feb 28. The original Oct and November gates were delayed; they were **not** satisfied retroactively.
 
-Current plan: [Roadmap v1.1](../PROJECT_ROADMAP.md) · rationale: [Decision record](../decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md).
+Current plan: [Roadmap v1.1](../../../docs/PROJECT_ROADMAP.md) · rationale: [Decision record](../decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md).
 
 ## 5. Files created/updated and Git work
 

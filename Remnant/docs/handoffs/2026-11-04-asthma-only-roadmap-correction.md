@@ -11,12 +11,12 @@ The student requested that the newly prepared roadmap cover only the asthma proj
 
 - Added [asthma-only roadmap revision snapshot](../archive/ASTHMA_ROADMAP_REVISION_2026-11-04.md), including reasons, current status, revised target dates, and analysis prerequisites.
 - Removed `docs/portfolio/CP_Research_Roadmap_2026-2027.html` from the current tree. Its original commit (`a5ff65a`) remains in Git history.
-- Appended this correction to [PROJECT_CHANGELOG.md](../PROJECT_CHANGELOG.md).
+- Appended this correction to [PROJECT_CHANGELOG.md](../../../docs/PROJECT_CHANGELOG.md).
 - Preserved the original v1.0 archive and active v1.1 roadmap. The new archive file is a dated revision snapshot, not a replacement for v1.0.
 
 ## Scientific state
 
-The [November 3 midpoint report](../reports/2026-11-03-classroom-midpoint-progress-report.md) documents Abstract discussion and the start of asthma-specific Methods. Full Methods, sample audit, preprocessing review, verified analysis, literature comparison, and a finalized independent question remain incomplete. No result was produced in this session.
+The [November 3 midpoint report](../../../docs/reports/2026-11-03-classroom-midpoint-progress-report.md) documents Abstract discussion and the start of asthma-specific Methods. Full Methods, sample audit, preprocessing review, verified analysis, literature comparison, and a finalized independent question remain incomplete. No result was produced in this session.
 
 ## Next session
 

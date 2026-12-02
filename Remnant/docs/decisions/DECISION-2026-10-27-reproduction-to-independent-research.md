@@ -57,7 +57,7 @@ An independent cohort must be demonstrably distinct; shared samples do not quali
 
 ## Near-term scope and schedule
 
-The existing SAT-adjusted [roadmap v1.1](../PROJECT_ROADMAP.md) remains authoritative. Through the December 5 SAT, focus on short guided reading and source-linked notes (~60–90 minutes/week). Afterward, audit metadata and run a feasible pilot only after evidence gates pass. Independent validation is an optional later extension, not a promised February deliverable.
+The existing SAT-adjusted [roadmap v1.1](../../../docs/PROJECT_ROADMAP.md) remains authoritative. Through the December 5 SAT, focus on short guided reading and source-linked notes (~60–90 minutes/week). Afterward, audit metadata and run a feasible pilot only after evidence gates pass. Independent validation is an optional later extension, not a promised February deliverable.
 
 ## Deliverables and decision gates
 

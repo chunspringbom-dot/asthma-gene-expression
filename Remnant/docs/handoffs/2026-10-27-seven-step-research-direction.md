@@ -15,12 +15,12 @@
 - **Current operational research question:** In a public gene-expression dataset, which genes differ between airway epithelial samples from people with asthma and healthy controls, and are selected inflammation-related patterns consistent with the original paper? **Provisional / educational reproduction.**
 - **Long-term direction:** Evaluate reproducibility and methodological limitations, review literature, and only then define a defensible distinct research question **if feasible**.
 - **Research phase:** Step 1 of the long-term seven-step progression (paper understanding), **in progress**. No verified GEO2R run or original analysis exists.
-- **Calendar:** The existing [SAT-adjusted v1.1 roadmap](../PROJECT_ROADMAP.md) remains the weekly execution schedule. SAT December 5, 2026; short reading sessions beforehand, sample audit/possible analysis afterward. The seven-step roadmap is **conceptual, not a replacement deadline schedule**.
+- **Calendar:** The existing [SAT-adjusted v1.1 roadmap](../../../docs/PROJECT_ROADMAP.md) remains the weekly execution schedule. SAT December 5, 2026; short reading sessions beforehand, sample audit/possible analysis afterward. The seven-step roadmap is **conceptual, not a replacement deadline schedule**.
 
 ## 3. Work completed this session
 
 1. Read the live repository README, roadmap v1.1, changelog, handoff rules, prior session handoff, project charter, and October 27 strategy decision.
-2. Added the student's requested **seven-stage research roadmap** to the [README](../../README.md#seven-step-research-roadmap-long-term-direction):
+2. Added the student's requested **seven-stage research roadmap** to the [README](https://github.com/chunspringbom-dot/asthma-gene-expression/blob/b50bed0872ed9704d38f5a985844604f83bf6b8a/README.md#seven-step-research-roadmap-long-term-direction):
    1. Understand the existing asthma/COPD paper (biological foundation).
    2. Learn GSE67472 structure and analysis (data-analysis skills).
    3. Compare roughly 5–10 related papers (existing knowledge).
@@ -29,7 +29,7 @@
    6. Perform data analysis (hypothesis evaluation).
    7. Write an English research paper (transparent scientific report).
 3. Linked the decision record and this handoff from the README's project-control navigation.
-4. Logged this README-roadmap/handoff step in the [PROJECT_CHANGELOG](../PROJECT_CHANGELOG.md).
+4. Logged this README-roadmap/handoff step in the [PROJECT_CHANGELOG](../../../docs/PROJECT_CHANGELOG.md).
 5. Preserved the prior roadmap v1.1, existing files, and explicit 'not completed' status.
 
 **These are documentation and strategy outputs, not research results.**
@@ -39,13 +39,13 @@
 - [Christenson et al. (2015), PubMed](https://pubmed.ncbi.nlm.nih.gov/25611785/) — existing scientific paper under guided study; no claim of completed full-paper reading.
 - [NCBI GEO GSE67472](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472) — provisional public study series requiring sample-group and platform verification before analysis.
 - [Prior October 27 research-direction decision](../decisions/DECISION-2026-10-27-reproduction-to-independent-research.md) — assistant-drafted synthesis of student's questions about originality, replication, and plagiarism; explains why this roadmap was adopted.
-- [Roadmap v1.1](../PROJECT_ROADMAP.md) and [project charter](../PROJECT_CHARTER.md) — existing capacity, timing, gates, and provisional analysis scope.
+- [Roadmap v1.1](../../../docs/PROJECT_ROADMAP.md) and [project charter](../PROJECT_CHARTER.md) — existing capacity, timing, gates, and provisional analysis scope.
 - **Evidence type:** The seven stages are the student's proposed **plan**, not findings sourced from a paper. Links to scientific sources are study references, not evidence that analysis has occurred.
 
 ## 5. Decisions made
 
 - **Adopted:** Expose the requested seven-step **long-term research direction in README**, separate from the weekly roadmap.
-- **Adopted:** Write a dated handoff because the change affects research strategy and files, per [handoff rules](../SESSION_HANDOFF_RULES.md).
+- **Adopted:** Write a dated handoff because the change affects research strategy and files, per [handoff rules](../../../docs/SESSION_HANDOFF_RULES.md).
 - **Unchanged:** SAT-adjusted weekly execution roadmap v1.1 and evidence gates; GSE67472 only as a candidate; no claim of a new biomarker or treatment prediction.
 - **Provisional:** A genuinely independent question or external validation will be pursued **only if** literature review, data availability, and methodological feasibility justify it.
 - **Integrity:** Reproduction alone is not plagiarism when properly credited, but repeating prior work does not demonstrate novelty; distinguish reproducibility, validation, and causal claims.

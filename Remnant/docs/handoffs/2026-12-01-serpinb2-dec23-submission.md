@@ -22,7 +22,7 @@ ACQ 2.0 cases can motivate the question in the introduction. The full ACQ range 
 
 ## Presentation and verification update
 
-- [Six-slide English presentation draft](../presentation/serpinb2-presentation.html) and [Korean rehearsal notes with English speaking prompts](../presentation/serpinb2-speaker-notes.md).
+- [Six-slide English presentation draft](../../../docs/presentation/serpinb2-presentation.html) and [Korean rehearsal notes with English speaking prompts](../../../docs/presentation/serpinb2-speaker-notes.md).
 - Recalculated the group counts, correlations, and intervals from the committed analysis table. The 38 brushing records include 14 mild, 13 moderate, and 11 severe cases. The biopsy series describes 47 severe asthma cases, with 42 retained by the numeric ACQ filter.
 - The source records confirm the tissue labels. Keep exact ACQ version and timing open pending the original methods or supplements. Re-extraction from all original GEO inputs remains pending.
 - The student should explain the question, the three comparison groups, the full-cohort negative correlation, and the uncertainty in severe asthma without reading a script. Record only the research contributions each person or tool completed.
@@ -41,9 +41,9 @@ A third cohort, additional genes, causal treatment models, and new subgroup anal
 
 ## Open these files first
 
-- [Active roadmap v1.5](../PROJECT_ROADMAP.md) and [deadline decision](../decisions/DECISION-2026-12-01-dec23-submission.md)
-- [Changelog and timeline](../PROJECT_CHANGELOG.md)
-- [Analysis notes, data, and code](../../results/2026-12-01-serpinb2/README.md), [summary table](../../results/2026-12-01-serpinb2/summary.csv), and [scatterplot](../../results/2026-12-01-serpinb2/serpin.png)
+- [Active roadmap v1.5](../../../docs/PROJECT_ROADMAP.md) and [deadline decision](../../../docs/decisions/DECISION-2026-12-01-dec23-submission.md)
+- [Changelog and timeline](../../../docs/PROJECT_CHANGELOG.md)
+- [Analysis notes, data, and code](../../../results/2026-12-01-serpinb2/README.md), [summary table](../../../results/2026-12-01-serpinb2/summary.csv), and [scatterplot](../../../results/2026-12-01-serpinb2/serpin.png)
 
 ## Resume prompt
 

@@ -1,57 +1,17 @@
 # Asthma Gene Expression Capstone
 
-A student-led, AI-assisted bioinformatics capstone investigating airway epithelial gene-expression differences in asthma using publicly available data.
+How closely does airway SERPINB2 expression track recent asthma control, and how does it change after a week of inhaled fluticasone? This student-led, AI-assisted capstone reanalyzes three public asthma datasets. [한국어 연구 이야기와 파일 안내](docs/RESEARCH_STORY_KO.md)
 
-> **December 1, 2026** · [SERPINB2 analyses, figure and downloads](results/2026-12-01-serpinb2/README.md) · [Current research question](docs/decisions/DECISION-2026-12-01-serpinb2.md)
+## Findings
 
-## Start here
-
-- [Active roadmap v1.4](docs/PROJECT_ROADMAP.md) — evidence-first workflow, schedule and verification gates.
-- [November scope handoff — Nov 25](docs/handoffs/2026-11-25-asthma-control-and-type-2-expression.md) — scope decision and patient-level data audit.
-- [Q9 student investigation](research/student-investigations/2026-11-24-q9-th2-low-asthma.md) — tentative hypothesis, proposed comparison, and next checkpoint.
-- [Initial literature evidence matrix](research/literature/2026-11-24-initial-evidence-matrix.md) · [Guided learning checkpoint](research/paper-notes/2026-11-24-guided-methods-results-discussion.md)
-- [Earlier workflow handoff](docs/handoffs/2026-11-24-ai-assisted-research-workflow.md) · [Initial literature handoff](docs/handoffs/2026-11-24-initial-literature-evidence.md)
-- [Nov 24 workflow decision](docs/decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md) — division of labor and research integrity.
-- [Nov 3 midpoint report](docs/reports/2026-11-03-classroom-midpoint-progress-report.md) — historical progress evidence.
-- [Project charter](docs/PROJECT_CHARTER.md) · [Changelog](docs/PROJECT_CHANGELOG.md) · [Handoff rules](docs/SESSION_HANDOFF_RULES.md)
-- [Archived v1.0](docs/archive/PROJECT_ROADMAP_v1.0_2026-10-13.md) · [Archived v1.1](docs/archive/PROJECT_ROADMAP_v1.1_2026-10-26.md) · [Nov 4 revision snapshot](docs/archive/ASTHMA_ROADMAP_REVISION_2026-11-04.md)
-
-## November research question
-
-Among patients with asthma, how closely does asthma control (ACQ) track a predefined type 2 gene-expression score in airway epithelial cells? How much does the expression score vary among patients with similar ACQ scores? The first candidate is [GSE89809](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89809). [Decision and rationale](docs/decisions/DECISION-2026-11-25-asthma-control.md).
-
-## Research workflow
-
-| Stage | AI assistance | Student-led contribution |
+| Dataset and comparison | Result | Interpretation |
 |---|---|---|
-| 1. Evidence briefing | Explain relevant papers with source locations; build a comparison matrix (start 2–3, expand toward 5–10) | Verify key claims, understand design, ask questions |
-| 2. Educational pilot | Audit metadata, prepare reproducible analysis and explain actual output if feasible | Verify representative sample labels and understand group comparison |
-| 3. Investigation | Help interpret patterns, locate relevant sources and alternatives | Select a pattern, propose a focused question, investigate genes/pathways or limitations, write own evidence-linked interpretation |
-| 4. Scope decision | Assess literature comparability and feasibility | Decide and justify a research question or educational reanalysis endpoint |
-| 5. Follow-up | Run justified, documented analyses if possible | Critique results, assess alternatives and explain findings |
-| 6. Report | Assist organization, clarity and reproducibility | Own scientific decisions and clearly attributed student interpretation |
+| GSE89809, 38 airway brushings | Spearman correlation with ACQ was −0.536 overall and −0.310 after centering ranks by recorded severity. | Accounting for severity weakened the association. The adjusted interval included zero. [Analysis](results/2026-12-01-serpinb2/severity-check.md) |
+| GSE143303, 42 severe asthma biopsies | Correlation was +0.29 (95% interval −0.02 to +0.56). | The estimate was uncertain. Tissue and eligibility differed between cohorts. [Tables and figure](results/2026-12-01-serpinb2/README.md) |
+| GSE4302, 32 paired participants | Mean one-week change in the fluticasone arm minus placebo was −1.532 log₂ units (95% CI −2.191 to −0.872). | This reproduces the published direction of the molecular response in the same trial. Individual symptom changes were unavailable. [Trial reanalysis](results/2026-12-02-gse4302-serpinb2/README.md) |
 
-No stage is marked complete by adopting this plan. Published findings are distinct from AI-assisted computed results and student investigation. Pilot-derived questions remain exploratory; same-dataset follow-up is not independent validation. Compare published statistics descriptively unless a defensible synthesis method and comparable data exist.
+## Explore the project
 
-## Expected outputs
-
-- Cited literature evidence matrix and source-linked paper explanations.
-- Verified sample manifest, data/processing documentation, analysis protocol.
-- Actual analysis code/settings, raw outputs, interpreted tables and figures if feasible.
-- Student investigation notes, question rationale and limitations.
-- English report with contributions and reproducibility statement.
-
-## Repository structure
-
-- `docs/`: roadmap, charter, changelog, decisions, archives, handoffs, reports and templates.
-- `research/paper-notes/`: historical reading notes; [student Abstract interpretation](research/paper-notes/2026-10-26-abstract-reading-feedback.md).
-- `research/literature/`: source-linked explanations and evidence matrix when produced; [paper structure guide](research/literature/christenson-2015-paper-structure.md).
-- `research/student-investigations/`: planned location for authentic student follow-up notes.
-- `research/`: dataset audit and analysis protocol.
-- `scripts/` and `results/`: actual executable methods and saved outputs when available, not proof of completed analysis by directory existence.
-
-## Integrity and timeline
-
-Record source URLs, sample IDs, preprocessing, comparison direction, exclusions, settings/code, and results. Report null findings, multiple-testing adjustments where relevant, and limitations. Do not invent values, student authorship or analysis runs; no diagnostic, causal or treatment-prediction claims. Cite AI assistance and comply with applicable school/admission requirements. Check reuse terms before redistributing data; no license has been selected.
-
-SAT December 5 remains the priority. No mandatory work before the exam; aim for 3–4 hours/week afterwards if feasible. February 28, 2027 is a conditional portfolio target. A bounded educational reanalysis is acceptable if a distinct contribution cannot be supported.
+- [Student's question](research/student-investigations/2026-11-25-classification-question.md) and [SERPINB2 selection](docs/decisions/DECISION-2026-12-01-serpinb2.md) document the scientific choices. AI assisted with calculations, code, and drafts.
+- [Latest handoff](docs/handoffs/2026-12-02-serpinb2-analysis-to-presentation.md) lists the pending sensitivity check and presentation revisions. Final submission is December 23, 2026.
+- [Research timeline](docs/PROJECT_CHANGELOG.md) and [Remnant index](Remnant/README.md) trace earlier ideas and document why the scope changed.

@@ -1,6 +1,6 @@
 # Archived original roadmap (v1.0)
 
-> Historical copy retained on 2026-10-26 before revising the plan for a December 5 SAT exam. This is **not** the active schedule; see [the current roadmap](../PROJECT_ROADMAP.md) and [decision record](../decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md). The original planned milestones were not all achieved.
+> Historical copy retained on 2026-10-26 before revising the plan for a December 5 SAT exam. This is **not** the active schedule; see [the current roadmap](../../../docs/PROJECT_ROADMAP.md) and [decision record](../decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md). The original planned milestones were not all achieved.
 
 ---
 

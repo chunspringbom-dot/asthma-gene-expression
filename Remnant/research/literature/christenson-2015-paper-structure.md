@@ -83,4 +83,4 @@ Source locator: **Discussion**.
 
 - [Student's Oct 26 first reading/feedback](../paper-notes/2026-10-26-abstract-reading-feedback.md)
 - [Original side-by-side reading notebook](../paper-notes/2026-10-13-original-paper-reading.md)
-- [Current project roadmap](../../docs/PROJECT_ROADMAP.md)
+- [Current project roadmap](../../../docs/PROJECT_ROADMAP.md)

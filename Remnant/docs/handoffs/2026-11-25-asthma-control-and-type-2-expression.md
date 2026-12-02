@@ -23,7 +23,7 @@ Recorded the student's classification question, the reason for moving beyond the
 
 ## Files and Git state
 
-This documentation update links the [decision](../decisions/DECISION-2026-11-25-asthma-control.md), [changelog](../PROJECT_CHANGELOG.md), [active roadmap](../PROJECT_ROADMAP.md), [archived roadmap](../archive/PROJECT_ROADMAP_v1.2_2026-11-24.md), [investigation note](../../research/student-investigations/2026-11-25-classification-question.md) and [README](../../README.md). See the [repository history](https://github.com/chunspringbom-dot/asthma-gene-expression/commits/main/) for the commits.
+This documentation update links the [decision](../decisions/DECISION-2026-11-25-asthma-control.md), [changelog](../../../docs/PROJECT_CHANGELOG.md), [active roadmap](../../../docs/PROJECT_ROADMAP.md), [archived roadmap](../archive/PROJECT_ROADMAP_v1.2_2026-11-24.md), [investigation note](../../../research/student-investigations/2026-11-25-classification-question.md) and [README](../../../README.md). See the [repository history](https://github.com/chunspringbom-dot/asthma-gene-expression/commits/main/) for the commits.
 
 ## Resume prompt
 

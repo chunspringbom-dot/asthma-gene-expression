@@ -1,13 +1,13 @@
 # Project Roadmap — v1.2 (AI-assisted evidence, student-led investigation)
 
 **Revised:** 2026-11-24 | **Status:** Active | **Target:** 2027-02-28, conditional  
-**Previous versions:** [v1.0](archive/PROJECT_ROADMAP_v1.0_2026-10-13.md), [v1.1](archive/PROJECT_ROADMAP_v1.1_2026-10-26.md), [November 4 snapshot](archive/ASTHMA_ROADMAP_REVISION_2026-11-04.md).  
-**Decision:** [November 24 workflow decision](decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md).  
-**Handoff:** [November 24](handoffs/2026-11-24-ai-assisted-research-workflow.md).
+**Previous versions:** [v1.0](PROJECT_ROADMAP_v1.0_2026-10-13.md), [v1.1](PROJECT_ROADMAP_v1.1_2026-10-26.md), [November 4 snapshot](ASTHMA_ROADMAP_REVISION_2026-11-04.md).
+**Decision:** [November 24 workflow decision](../decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md).
+**Handoff:** [November 24](../handoffs/2026-11-24-ai-assisted-research-workflow.md).
 
 ## Actual baseline — not a completion claim
 
-Guided Abstract discussion and asthma-specific Methods begun, as recorded in the [November 3 report](reports/2026-11-03-classroom-midpoint-progress-report.md). November 4 was documentation correction only. No subsequent research output was identified in the repository before this revision. Weeks 4–7 reading/metadata milestones are not established as complete. Full sample mapping, preprocessing audit, verified GEO2R or other analysis, literature matrix, student-led gap assessment, final independent question and original results remain incomplete. Blockers: insufficient student time, difficult paper reading and December 5 SAT. Do not backfill missed work.
+Guided Abstract discussion and asthma-specific Methods begun, as recorded in the [November 3 report](../../../docs/reports/2026-11-03-classroom-midpoint-progress-report.md). November 4 was documentation correction only. No subsequent research output was identified in the repository before this revision. Weeks 4–7 reading/metadata milestones are not established as complete. Full sample mapping, preprocessing audit, verified GEO2R or other analysis, literature matrix, student-led gap assessment, final independent question and original results remain incomplete. Blockers: insufficient student time, difficult paper reading and December 5 SAT. Do not backfill missed work.
 
 **Provisional learning question:** Which genes differ between asthma and healthy airway epithelial samples in GSE67472, and how do selected patterns compare with published findings? The 62 asthma and 43 control subjects described by the source are not yet an audited sample manifest. The dataset is not the paper's COPD or GLUCOLD treatment cohorts.
 

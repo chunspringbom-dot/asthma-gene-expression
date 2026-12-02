@@ -21,4 +21,4 @@ Replace v1.1's reading-first execution schedule with evidence-first, AI-assisted
 
 Before SAT, no compulsory work; optionally review a short briefing and identify a question. After SAT, prioritize source-linked evidence and a verified pilot rather than more administrative documents. If data access or metadata prevents a valid comparison, report the blocker and continue descriptive literature comparison; no invented results. A well-documented educational reanalysis is sufficient if independent novelty cannot be supported.
 
-See [active roadmap](../PROJECT_ROADMAP.md), [November 3 report](../reports/2026-11-03-classroom-midpoint-progress-report.md), [November 4 handoff](../handoffs/2026-11-04-asthma-only-roadmap-correction.md).
+See [active roadmap](../../../docs/PROJECT_ROADMAP.md), [November 3 report](../../../docs/reports/2026-11-03-classroom-midpoint-progress-report.md), [November 4 handoff](../handoffs/2026-11-04-asthma-only-roadmap-correction.md).

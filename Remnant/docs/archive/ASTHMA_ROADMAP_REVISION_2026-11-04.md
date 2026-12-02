@@ -2,8 +2,8 @@
 
 **Scope:** Asthma Gene Expression Capstone only.
 **Document status:** Dated planning snapshot saved in `docs/archive/` at the student's request. This is not the original v1.0 roadmap and does not overwrite it.
-**Execution baseline:** [Project roadmap v1.1](../PROJECT_ROADMAP.md). The revised targets below are recorded for the next planning update; this archive entry does not silently replace the active schedule.
-**Progress evidence:** [November 3 midpoint report](../reports/2026-11-03-classroom-midpoint-progress-report.md).
+**Execution baseline:** [Project roadmap v1.1](../../../docs/PROJECT_ROADMAP.md). The revised targets below are recorded for the next planning update; this archive entry does not silently replace the active schedule.
+**Progress evidence:** [November 3 midpoint report](../../../docs/reports/2026-11-03-classroom-midpoint-progress-report.md).
 
 ## Why this revision was made
 
@@ -61,4 +61,4 @@ Capacity remains 60–90 minutes/week through December 4 and a target of 3–4 h
 
 Continue Christenson et al. (2015), **Methods → Subjects and Sample Preparation → Asthma dataset—asthma and control subjects**. Explain the participants, tissue, measurements, and group definitions in the student's own words, then list the metadata questions that must be resolved.
 
-See the [November 4 handoff](../handoffs/2026-11-04-asthma-only-roadmap-correction.md) and [change log](../PROJECT_CHANGELOG.md).
+See the [November 4 handoff](../handoffs/2026-11-04-asthma-only-roadmap-correction.md) and [change log](../../../docs/PROJECT_CHANGELOG.md).
