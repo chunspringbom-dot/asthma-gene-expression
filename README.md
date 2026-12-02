@@ -18,6 +18,20 @@ How closely does airway SERPINB2 expression track recent asthma control, and how
 - [Latest handoff](docs/handoffs/2026-12-02-serpinb2-analysis-to-presentation.md) lists the pending sensitivity check and presentation revisions. Final submission is December 23, 2026.
 - [Research timeline](docs/PROJECT_CHANGELOG.md) and [Remnant index](docs/REMNANT_GUIDE.md) trace earlier ideas and document why the scope changed.
 
+## Repository structure
+
+| Path | Contents |
+|---|---|
+| [`docs/`](docs/) | Project roadmap, charter, changelog, and research guides in English and Korean |
+| [`docs/decisions/`](docs/decisions/) and [`docs/handoffs/`](docs/handoffs/) | Research decisions, scope changes, and notes for resuming work |
+| [`docs/research/`](docs/research/) | Reviews of severity criteria and prior work on corticosteroid response |
+| [`docs/reports/`](docs/reports/) and [`docs/presentation/`](docs/presentation/) | Classroom progress report, slide draft, and speaker notes |
+| [`research/`](research/) | Dataset feasibility review and the SERPINB2 reanalysis rationale |
+| [`research/paper-notes/`](research/paper-notes/), [`research/literature/`](research/literature/), and [`research/student-investigations/`](research/student-investigations/) | Paper notes, literature evidence, and the student's research questions and hypotheses |
+| [`results/`](results/) | Analysis scripts, CSV tables, and a figure, organized by the [ACQ and severity analysis](results/2026-12-01-serpinb2/README.md) and the [fluticasone trial reanalysis](results/2026-12-02-gse4302-serpinb2/README.md) |
+| [`Remnant/`](Remnant/) | Earlier roadmaps and the deferred treatment-response prediction proposal. [Archive guide](docs/REMNANT_GUIDE.md) |
+| [`docs/templates/`](docs/templates/) and [`templates/`](templates/) | Paper review, research log, and reading-note templates |
+
 ## Project background and original research plan
 
 The December 2 findings and handoff above describe the current submission. The following project overview records the earlier scope, workflow and anticipated outputs.
@@ -63,15 +77,6 @@ No stage is marked complete by adopting this plan. Published findings are distin
 - Actual analysis code/settings, raw outputs, interpreted tables and figures if feasible.
 - Student investigation notes, question rationale and limitations.
 - English report with contributions and reproducibility statement.
-
-## Repository structure
-
-- `docs/`: roadmap, charter, changelog, decisions, archives, handoffs, reports and templates.
-- `research/paper-notes/`: historical reading notes; [student Abstract interpretation](research/paper-notes/2026-10-26-abstract-reading-feedback.md).
-- `research/literature/`: source-linked explanations and evidence matrix when produced; [paper structure guide](research/literature/christenson-2015-paper-structure.md).
-- `research/student-investigations/`: planned location for authentic student follow-up notes.
-- `research/`: dataset audit and analysis protocol.
-- `scripts/` and `results/`: actual executable methods and saved outputs when available, not proof of completed analysis by directory existence.
 
 ## Integrity and timeline
 
