@@ -23,6 +23,7 @@ This is an **event timeline**, not a list of claimed scientific achievements. Ea
 | **2026-11-25** | Shifted from the asthma–control comparison to asking whether patients with similar asthma control (ACQ) have similar airway type 2 gene expression. Selected GSE89809 as the leading candidate and updated the roadmap to v1.3. | [Decision and rationale](decisions/DECISION-2026-11-25-asthma-control.md), [handoff](handoffs/2026-11-25-asthma-control-and-type-2-expression.md) | Research question selected. Sample audit, score definition and analysis pending. |
 | **2026-12-01** | Selected exploratory SERPINB2 follow-up, regenerated primary outputs and examined steroid and phenotype strata. | [Decision](decisions/DECISION-2026-12-01-serpinb2.md), [results](../results/2026-12-01-serpinb2/README.md), [roadmap v1.4](PROJECT_ROADMAP.md) | Analyses completed. Interpretation and report pending. |
 | **2026-12-01** | Advanced submission to Dec 23 and froze two-cohort scope. | [Deadline decision](decisions/DECISION-2026-12-01-dec23-submission.md), [roadmap v1.5](PROJECT_ROADMAP.md) | Schedule revised; final report pending. |
+| **2026-12-02** | Student requested more research before rehearsals. Reanalyzed the same 38 brushing samples after accounting for recorded severity. | [Methods, results and reproducible script](../results/2026-12-01-serpinb2/severity-check.md) | Exploratory analysis completed. Independent verification and student interpretation pending. |
 
 ## November 4, 2026 — Asthma-only roadmap correction
 
