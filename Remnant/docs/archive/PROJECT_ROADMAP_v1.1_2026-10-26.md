@@ -5,7 +5,7 @@
 **Working period:** 2026-10-13 through 2027-02-28  
 **Version:** **1.1 — current**  
 **Earlier plan:** [v1.0 archived intact](PROJECT_ROADMAP_v1.0_2026-10-13.md)
-**Decision:** [2026-10-26 reading workflow + SAT schedule](../decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md)
+**Decision:** [2026-10-26 reading workflow + SAT schedule](../../../docs/decisions/DECISION-2026-10-26-reading-workflow-and-sat-schedule.md)
 **Change history:** [PROJECT_CHANGELOG.md](../../../docs/PROJECT_CHANGELOG.md)
 
 ## 1. Objective and honest current status
@@ -87,8 +87,8 @@ Re-check feasibility **on Dec 13**. If a primary gate is missed, write a dated h
 - [Original paper full text, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4407484/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25611785/)
 - [GSE67472 official GEO record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472)
 - [GEO2R guide](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html)
-- [Paper structure reference (assistant-prepared)](../../research/literature/christenson-2015-paper-structure.md)
-- [Student Abstract initial interpretation](../../research/paper-notes/2026-10-26-abstract-reading-feedback.md)
-- [Source-linked reading notebook](../../research/paper-notes/2026-10-13-original-paper-reading.md)
-- [Project charter — provisional question and feasibility rules](../PROJECT_CHARTER.md)
+- [Paper structure reference (assistant-prepared)](../../../research/literature/christenson-2015-paper-structure.md)
+- [Student Abstract initial interpretation](../../../research/paper-notes/2026-10-26-abstract-reading-feedback.md)
+- [Source-linked reading notebook](../../../research/paper-notes/2026-10-13-original-paper-reading.md)
+- [Project charter — provisional question and feasibility rules](../../../docs/PROJECT_CHARTER.md)
 - [Handoff rules](../../../docs/SESSION_HANDOFF_RULES.md)

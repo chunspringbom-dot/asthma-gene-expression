@@ -41,4 +41,4 @@ A carefully reasoned negative conclusion — “this dataset cannot answer a pre
 
 - [GSE67472 GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472)
 - [Associated paper (PMC4407484)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4407484/)
-- [Learning session record](../paper-notes/2026-10-14-copd-asthma-biomarkers-learning.md)
+- [Learning session record](../../../research/paper-notes/2026-10-14-copd-asthma-biomarkers-learning.md)

@@ -62,4 +62,4 @@ Before the SAT, the current plan is approximately 60–90 minutes per week for t
 
 1. Christenson SA, et al. Asthma-COPD overlap: Clinical relevance of genomic signatures of type 2 inflammation in chronic obstructive pulmonary disease. *American Journal of Respiratory and Critical Care Medicine*. 2015;191:758–766. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25611785/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4407484/).
 2. NCBI GEO. [GSE67472: Airway epithelial gene expression in asthma versus healthy controls](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472).
-3. [Project roadmap](../PROJECT_ROADMAP.md) and [research direction handoff](../../Remnant/docs/handoffs/2026-10-27-seven-step-research-direction.md).
+3. [Project roadmap](../PROJECT_ROADMAP.md) and [research direction handoff](../handoffs/2026-10-27-seven-step-research-direction.md).

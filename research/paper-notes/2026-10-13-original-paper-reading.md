@@ -43,7 +43,7 @@ GitHub Markdown tables show two columns in **Preview**, but the editor is plain 
 
 ## Important workflow note (adopted 2026-10-26)
 
-Use **assistant explanation → original source verification → student wording → evidence-linked GitHub commit**. The following blank sections are **prompts**, not implied evidence of understanding. Do not copy assistant reference text into student-authored fields without attribution. The current schedule is [Roadmap v1.1](../../../docs/PROJECT_ROADMAP.md), with SAT on Dec 5.
+Use **assistant explanation → original source verification → student wording → evidence-linked GitHub commit**. The following blank sections are **prompts**, not implied evidence of understanding. Do not copy assistant reference text into student-authored fields without attribution. The current schedule is [Roadmap v1.1](../../docs/PROJECT_ROADMAP.md), with SAT on Dec 5.
 
 ## 1. My first-pass understanding
 

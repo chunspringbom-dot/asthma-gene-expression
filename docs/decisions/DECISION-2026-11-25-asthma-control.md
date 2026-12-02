@@ -8,4 +8,4 @@ The earlier GSE67472 asthma–control comparison addressed differences between d
 
 A ranking across diseases would require comparable tissues and outcome scales. Assessing clinician judgement would require recorded predictions. A cross-sectional sample can describe within-cohort variation while leaving causes and population frequencies open. Christenson et al. and the Q9 work supply background. The selected question is a capstone reanalysis with an open novelty assessment.
 
-[Evidence and original proposal](../../../research/student-investigations/2026-11-25-classification-question.md) · [Session handoff](../handoffs/2026-11-25-asthma-control-and-type-2-expression.md)
+[Evidence and original proposal](../../research/student-investigations/2026-11-25-classification-question.md) · [Session handoff](../handoffs/2026-11-25-asthma-control-and-type-2-expression.md)

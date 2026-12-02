@@ -37,7 +37,7 @@ Replace an expectation of full independent technical reading before help with:
 - Provisional candidate **GSE67472**; provisional contrast asthma vs healthy airway epithelial expression.
 - **Not** an analysis of the original paper's complete COPD cohorts or GLUCOLD treatment experiment.
 - No claim of independent replication, clinical steroid-response prediction, or causation.
-- Steroid biomarker study remains [an optional future direction](../../research/future-directions/treatment-response-biomarker-study.md), requiring different verified data and a new decision before any scope change.
+- Steroid biomarker study remains [an optional future direction](../../Remnant/research/future-directions/treatment-response-biomarker-study.md), requiring different verified data and a new decision before any scope change.
 
 ## What changes in GitHub
 

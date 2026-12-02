@@ -61,4 +61,4 @@ Capacity remains 60–90 minutes/week through December 4 and a target of 3–4 h
 
 Continue Christenson et al. (2015), **Methods → Subjects and Sample Preparation → Asthma dataset—asthma and control subjects**. Explain the participants, tissue, measurements, and group definitions in the student's own words, then list the metadata questions that must be resolved.
 
-See the [November 4 handoff](../handoffs/2026-11-04-asthma-only-roadmap-correction.md) and [change log](../../../docs/PROJECT_CHANGELOG.md).
+See the [November 4 handoff](../../../docs/handoffs/2026-11-04-asthma-only-roadmap-correction.md) and [change log](../../../docs/PROJECT_CHANGELOG.md).

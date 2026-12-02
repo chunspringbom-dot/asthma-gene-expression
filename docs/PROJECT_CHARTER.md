@@ -6,7 +6,7 @@
 - **Working period:** October 2026 – February 2027
 - **Research area:** Gene expression / airway inflammation / asthma
 - **Project type:** Student-led analysis of public research data
-- **Status (2026-11-24):** Guided Abstract discussion and asthma-specific Methods begun; full sample audit and verified analysis incomplete. See [active roadmap v1.2](../../docs/PROJECT_ROADMAP.md) and [workflow decision](decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md).
+- **Status (2026-11-24):** Guided Abstract discussion and asthma-specific Methods begun; full sample audit and verified analysis incomplete. See [active roadmap v1.2](PROJECT_ROADMAP.md) and [workflow decision](decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md).
 
 ## Research question (provisional)
 
@@ -80,7 +80,7 @@ A surprising or non-significant result can still be a valid outcome if the analy
 - **Jan 4–31:** Student follow-up investigation, literature gap assessment, scope decision and any justified follow-up analysis.
 - **Feb 1–28:** Verification, English report and portfolio; deadline conditional.
 
-See [active roadmap](../../docs/PROJECT_ROADMAP.md), [archived v1.1](archive/PROJECT_ROADMAP_v1.1_2026-10-26.md) and [changelog](../../docs/PROJECT_CHANGELOG.md). No missed work is retroactively marked complete.
+See [active roadmap](PROJECT_ROADMAP.md), [archived v1.1](../Remnant/docs/archive/PROJECT_ROADMAP_v1.1_2026-10-26.md) and [changelog](PROJECT_CHANGELOG.md). No missed work is retroactively marked complete.
 
 ## Immediate next actions
 

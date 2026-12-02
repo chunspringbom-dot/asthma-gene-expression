@@ -1,7 +1,7 @@
 # Session Handoff — Guided paper review to student investigation
 
 **Date:** 2026-11-24  
-**Roadmap:** [v1.2](../../../docs/PROJECT_ROADMAP.md)
+**Roadmap:** [v1.2](../PROJECT_ROADMAP.md)
 **Status:** Initial literature review and guided conceptual checkpoint completed; student-led investigation and original data analysis pending.
 
 ## 1. Current project and scope
@@ -10,7 +10,7 @@ The capstone investigates airway epithelial gene-expression heterogeneity in ast
 
 ## 2. Work actually completed
 
-- Adopted AI-assisted evidence review and student-led follow-up under [v1.2](../../../docs/PROJECT_ROADMAP.md); the preceding [workflow handoff](2026-11-24-ai-assisted-research-workflow.md) records the planning decision.
+- Adopted AI-assisted evidence review and student-led follow-up under [v1.2](../PROJECT_ROADMAP.md); the preceding [workflow handoff](2026-11-24-ai-assisted-research-workflow.md) records the planning decision.
 - Prepared an [initial literature evidence matrix](../../research/literature/2026-11-24-initial-evidence-matrix.md) comparing Christenson (2015), Woodruff (2007), Woodruff (2009), and Kuo (2017). It records published values, study designs, comparability and cohort-overlap cautions, and candidate follow-up questions. This is assistant-supported literature extraction, not capstone-computed output. See the [initial literature handoff](2026-11-24-initial-literature-evidence.md).
 - Explained the original paper's Abstract, background and objectives, Methods (asthma, BAEC, SAEC, GLUCOLD), Statistical Analysis (normalization, differential expression, log2 fold change, multiple-testing adjustment, GSEA, PCA-based T2S), Results and Discussion/Limitations.
 - Student answered all eight multiple-choice checkpoints correctly: Q1 B, Q2 B, Q3 A, Q4 C, Q5 B, Q6 A, Q7 C, Q8 B. See [guided learning checkpoint](../../research/paper-notes/2026-11-24-guided-methods-results-discussion.md). These responses establish guided recognition of concepts, not independent mastery, practical analytical competence or an independently authored interpretation.

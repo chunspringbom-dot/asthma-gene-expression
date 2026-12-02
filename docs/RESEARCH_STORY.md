@@ -4,9 +4,9 @@ English · [한국어](RESEARCH_STORY_KO.md)
 
 ## How the question changed
 
-In October, the student planned to compare gene expression in airway cells from people with asthma and healthy volunteers. While assessing GSE67472, the student asked what repeating a known comparison could teach them. The work at this stage consisted of checking the dataset and choosing a research direction. [Initial feasibility review](../Remnant/research/initial-dataset-feasibility-review.md)
+In October, the student planned to compare gene expression in airway cells from people with asthma and healthy volunteers. While assessing GSE67472, the student asked what repeating a known comparison could teach them. The work at this stage consisted of checking the dataset and choosing a research direction. [Initial feasibility review](../research/initial-dataset-feasibility-review.md)
 
-A paper on an asthma-associated inflammatory pattern in people with COPD drew the student's attention to differences among patients who share a diagnosis. On November 24, the student proposed comparing Th2-high and Th2-low asthma and examining how gene expression relates to lung function, measured by FEV₁. [Student hypothesis and feedback](../Remnant/research/student-investigations/2026-11-24-q9-th2-low-asthma.md)
+A paper on an asthma-associated inflammatory pattern in people with COPD drew the student's attention to differences among patients who share a diagnosis. On November 24, the student proposed comparing Th2-high and Th2-low asthma and examining how gene expression relates to lung function, measured by FEV₁. [Student hypothesis and feedback](../research/student-investigations/2026-11-24-q9-th2-low-asthma.md)
 
 On November 25, the student narrowed the question further. Do people with similar asthma symptoms also show similar airway inflammation? Ranking differences across diseases or evaluating clinicians' judgments would require other kinds of evidence. Public asthma records paired an Asthma Control Questionnaire (ACQ) score with airway gene expression for individual patients, making it possible to examine those two measurements together. [Question and rationale](../research/student-investigations/2026-11-25-classification-question.md)
 
@@ -29,6 +29,6 @@ In December, the project focused on one candidate gene, SERPINB2. The first ques
 | [Results](../results) | December 1 correlation tables, figure, and code, followed by the December 2 paired trial analysis |
 | [Reports](reports) and [presentation](presentation) | November classroom progress report, five-minute slide draft, and speaker notes |
 | [Current handoff](handoffs/2026-12-02-serpinb2-analysis-to-presentation.md), [roadmap](PROJECT_ROADMAP.md), and [changelog](PROJECT_CHANGELOG.md) | Next steps, deadlines, and the history of research decisions |
-| [Remnant](../Remnant/README.md) | Earlier proposals, plans, handoffs, and learning records |
+| [Remnant](REMNANT_GUIDE.md) | Superseded roadmaps and the deferred treatment-response prediction proposal |
 
 The student proposed questions and chose the research direction. AI assisted with code, statistical calculations, and drafts. As of December 2, the remaining work included repeating the analysis 38 times with one person omitted each time, recording the student's own interpretation, and finishing the English report, PDF, and presentation.

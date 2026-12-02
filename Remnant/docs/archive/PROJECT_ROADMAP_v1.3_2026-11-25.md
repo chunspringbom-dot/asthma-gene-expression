@@ -2,7 +2,7 @@
 
 **Revised:** 2026-11-25 | **Status:** Active | **Target:** 2027-02-28, conditional  
 **Previous versions:** [v1.0](PROJECT_ROADMAP_v1.0_2026-10-13.md), [v1.1](PROJECT_ROADMAP_v1.1_2026-10-26.md), [November 4 snapshot](ASTHMA_ROADMAP_REVISION_2026-11-04.md).
-**Decision:** [November 25 scope change](../decisions/DECISION-2026-11-25-asthma-control.md). Previous [v1.2 roadmap](PROJECT_ROADMAP_v1.2_2026-11-24.md).
+**Decision:** [November 25 scope change](../../../docs/decisions/DECISION-2026-11-25-asthma-control.md). Previous [v1.2 roadmap](PROJECT_ROADMAP_v1.2_2026-11-24.md).
 
 ## Active question
 
@@ -45,4 +45,4 @@ Capacity: optional up to 60–90 min/week before SAT only if feasible; 3–4 hou
 
 ## Resume
 
-Audit GSE89809 bronchial epithelial brushing records. Build one row per eligible patient with sample ID, ACQ, available treatment information and reasons for exclusions. Check duplicate IDs, missing values, questionnaire version and expression preprocessing. [Session handoff](../handoffs/2026-11-25-asthma-control-and-type-2-expression.md).
+Audit GSE89809 bronchial epithelial brushing records. Build one row per eligible patient with sample ID, ACQ, available treatment information and reasons for exclusions. Check duplicate IDs, missing values, questionnaire version and expression preprocessing. [Session handoff](../../../docs/handoffs/2026-11-25-asthma-control-and-type-2-expression.md).

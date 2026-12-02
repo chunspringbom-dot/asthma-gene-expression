@@ -2,8 +2,8 @@
 
 **Revised:** 2026-11-24 | **Status:** Active | **Target:** 2027-02-28, conditional  
 **Previous versions:** [v1.0](PROJECT_ROADMAP_v1.0_2026-10-13.md), [v1.1](PROJECT_ROADMAP_v1.1_2026-10-26.md), [November 4 snapshot](ASTHMA_ROADMAP_REVISION_2026-11-04.md).
-**Decision:** [November 24 workflow decision](../decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md).
-**Handoff:** [November 24](../handoffs/2026-11-24-ai-assisted-research-workflow.md).
+**Decision:** [November 24 workflow decision](../../../docs/decisions/DECISION-2026-11-24-ai-assisted-analysis-student-investigation.md).
+**Handoff:** [November 24](../../../docs/handoffs/2026-11-24-ai-assisted-research-workflow.md).
 
 ## Actual baseline — not a completion claim
 
