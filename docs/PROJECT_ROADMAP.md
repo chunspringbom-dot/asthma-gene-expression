@@ -9,8 +9,9 @@ How consistent is the association between ACQ and airway SERPINB2 expression acr
 | Dates | Deliverable |
 |---|---|
 | Dec 1–6 | Retain SAT priority. The slide draft, rehearsal notes, and recalculated summary are available. |
+| Dec 2 | Prioritize research. Completed the [severity-adjusted brushing analysis](../results/2026-12-01-serpinb2/severity-check.md). Keep the slide draft on hold during the research phase. |
 | Dec 7–10 | Finish source verification for ACQ version, timing, and extraction. Record unresolved details as limitations. |
-| Dec 11–15 | Revise the English Methods and Results. Practice explaining slides 1–4. |
+| Dec 11–15 | Compare the severity-adjusted result with the original paper, document the student's interpretation, and draft Methods and Results. |
 | Dec 16–18 | Student explains the comparison without notes, rehearses the five-minute talk, and drafts the interpretation. |
 | Dec 19–20 | Finish the English report, PDF, presentation, references, and contribution statement. |
 | Dec 21–22 | Buffer for teacher feedback, corrections, and final rehearsal. |
