@@ -15,7 +15,7 @@ How closely does airway SERPINB2 expression track recent asthma control, and how
 ## Explore the project
 
 - [Student's question](research/student-investigations/2026-11-25-classification-question.md) and [SERPINB2 selection](docs/decisions/DECISION-2026-12-01-serpinb2.md) document the scientific choices. AI assisted with calculations, code, and drafts.
-- [Latest handoff](docs/handoffs/2026-12-02-serpinb2-analysis-to-presentation.md) lists the pending sensitivity check and presentation revisions. Final submission is December 23, 2026.
+- [December 15 sensitivity check](results/2026-12-15-serpinb2-sensitivity/README.md) found weaker correlations after severity centering in all 38 omissions, with no sign reversals. The [latest handoff](docs/handoffs/2026-12-15-final-verification-to-student-annotation.md) gives five questions for student annotation. Final submission is December 23, 2026.
 - [Research timeline](docs/PROJECT_CHANGELOG.md) and [Remnant index](docs/REMNANT_GUIDE.md) trace earlier ideas and document why the scope changed.
 
 ## Repository structure
@@ -28,13 +28,14 @@ How closely does airway SERPINB2 expression track recent asthma control, and how
 | [`docs/reports/`](docs/reports/) and [`docs/presentation/`](docs/presentation/) | Classroom progress report, slide draft, and speaker notes |
 | [`research/`](research/) | Dataset feasibility review and the SERPINB2 reanalysis rationale |
 | [`research/paper-notes/`](research/paper-notes/), [`research/literature/`](research/literature/), and [`research/student-investigations/`](research/student-investigations/) | Paper notes, literature evidence, and the student's research questions and hypotheses |
+| [`results/2026-12-15-serpinb2-sensitivity/`](results/2026-12-15-serpinb2-sensitivity/) | Leave-one-out script, 38 omissions, summary, figures and limitations |
 | [`results/`](results/) | Analysis scripts, CSV tables, and a figure, organized by the [ACQ and severity analysis](results/2026-12-01-serpinb2/README.md) and the [fluticasone trial reanalysis](results/2026-12-02-gse4302-serpinb2/README.md) |
 | [`Remnant/`](Remnant/) | Earlier roadmaps and the deferred treatment-response prediction proposal. [Archive guide](docs/REMNANT_GUIDE.md) |
 | [`docs/templates/`](docs/templates/) and [`templates/`](templates/) | Paper review, research log, and reading-note templates |
 
 ## Project background and original research plan
 
-The December 2 findings and handoff above describe the current submission. The following project overview records the earlier scope, workflow and anticipated outputs.
+The December 2 and 15 findings and handoff above describe the current submission. The following project overview records the earlier scope, workflow and anticipated outputs.
 
 
 A student-led, AI-assisted bioinformatics capstone investigating airway epithelial gene-expression differences in asthma using publicly available data.

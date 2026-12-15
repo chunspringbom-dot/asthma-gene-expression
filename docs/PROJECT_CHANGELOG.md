@@ -25,6 +25,7 @@ This is an **event timeline**, not a list of claimed scientific achievements. Ea
 | **2026-12-01** | Advanced submission to Dec 23 and froze two-cohort scope. | [Deadline decision](decisions/DECISION-2026-12-01-dec23-submission.md), [roadmap v1.5](PROJECT_ROADMAP.md) | Schedule revised; final report pending. |
 | **2026-12-02** | Student requested more research before rehearsals. Reanalyzed the same 38 brushing samples after accounting for recorded severity. | [Methods, results and reproducible script](../results/2026-12-01-serpinb2/severity-check.md) | Exploratory analysis completed. Independent verification and student interpretation pending. |
 | **2026-12-02** | Completed the paired GSE4302 expression comparison and organized earlier project directions in Remnant. | [Trial results](../results/2026-12-02-gse4302-serpinb2/README.md), [research story](RESEARCH_STORY.md), [archive index](REMNANT_GUIDE.md) | Leave-one-out check and final materials pending. |
+| **2026-12-15** | Reproduced GSE89809 estimates and ran all 38 single deletions with AI assistance. | [Sensitivity analysis](../results/2026-12-15-serpinb2-sensitivity/README.md), [handoff](handoffs/2026-12-15-final-verification-to-student-annotation.md), [roadmap v1.6](PROJECT_ROADMAP.md) | 38/38 attenuated, no sign reversals. Student interpretation pending. |
 
 ## November 4, 2026 — Asthma-only roadmap correction
 

@@ -28,7 +28,7 @@ In December, the project focused on one candidate gene, SERPINB2. The first ques
 | [Decisions](decisions) and [research reviews](research) | Gene selection, submission scope, severity criteria, and prior studies |
 | [Results](../results) | December 1 correlation tables, figure, and code, followed by the December 2 paired trial analysis |
 | [Reports](reports) and [presentation](presentation) | November classroom progress report, five-minute slide draft, and speaker notes |
-| [Current handoff](handoffs/2026-12-02-serpinb2-analysis-to-presentation.md), [roadmap](PROJECT_ROADMAP.md), and [changelog](PROJECT_CHANGELOG.md) | Next steps, deadlines, and the history of research decisions |
+| [Current handoff](handoffs/2026-12-15-final-verification-to-student-annotation.md), [roadmap](PROJECT_ROADMAP.md), and [changelog](PROJECT_CHANGELOG.md) | Next steps, deadlines, and the history of research decisions |
 | [Remnant](REMNANT_GUIDE.md) | Superseded roadmaps and the deferred treatment-response prediction proposal |
 
 The student proposed questions and chose the research direction. AI assisted with code, statistical calculations, and drafts. As of December 2, the remaining work included repeating the analysis 38 times with one person omitted each time, recording the student's own interpretation, and finishing the English report, PDF, and presentation.
