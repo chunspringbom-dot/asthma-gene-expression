@@ -4,6 +4,10 @@
 
 Download [serpinb2-presentation.html](serpinb2-presentation.html) and open it in a browser. Use the arrow keys to advance. Use **Print / PDF** to print all six slides.
 
+## December 16 revision requirements (before final presentation)
+
+The run-of-show and report paragraphs below are the earlier December 1 draft, not the final talk. Use the [consistency audit](../research/2026-12-16-research-consistency-audit.md) and [student annotations](../../research/student-investigations/2026-12-16-student-annotations.md) to revise them. Include the severity-centered estimate −0.310 (stratified 95% interval −0.569 to +0.022), attenuation in all 38 single omissions, and the separate same-trial fluticasone–placebo molecular response difference −1.532 log2 (95% Welch CI −2.191 to −0.872). Do not imply the omitted-record range is a confidence interval. Prior Woodruff qPCR FEV1 correlations (baseline expression +0.53 at four weeks; expression change −0.62 at four weeks and −0.65 at eight weeks) are published evidence rather than our own clinical analyses. Our trial table has no linked ACQ/FEV1 outcomes. Emphasize the limits of generalization and clinical prediction. The existing HTML slide draft has not been updated by this audit.
+
 ## Five-minute run of show
 
 | Time | Slide | Explain in your own words |
