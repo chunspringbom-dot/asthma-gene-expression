@@ -38,7 +38,11 @@ The student requested that future annotation questions use actual study data rat
 
 **Scientific feedback.** Noncomparability limits interpretation but is not evidence in favor of the hypothesis. The negative pooled estimate did not persist in the severe-only brushing subset (−0.032); the severe biopsy point estimate (+0.294) was also uncertain. Both severe-only intervals include zero. Generalizability is not demonstrated, and the different signs should be reported without claiming a biological reversal.
 
-**Refined question — pending student answer.** Compare the severe-only brushing estimate (n=11, rho −0.032, 95% interval −0.731 to +0.625) with the severe biopsy estimate (n=42, rho +0.294, −0.016 to +0.558), rather than relying on the pooled-versus-severe comparison. What can their different point estimates and uncertainty establish about generalizability? See [summary table](../../results/2026-12-01-serpinb2/summary.csv).
+**Revised student reasoning.** The student observed that the entire reported 95% interval for GSE143303 severe asthma (−0.016 to +0.558) lies within that of GSE89809 severe asthma (−0.731 to +0.625). The student concluded that these results alone cannot establish a difference between the cohorts and proposed testing additional datasets.
+
+**Scientific feedback.** The point estimates have different signs (−0.032 and +0.294), but both intervals include zero. Interval overlap does not establish equivalence or replace a direct comparison of correlations. Additional comparable cohorts, with attention to tissue, severity definitions, ACQ measurement and treatment exposure, would help assess generalizability. No additional cohort has been verified in this annotation.
+
+**Status:** Revised question answered.
 
 ## 05 — Steroid response
 
