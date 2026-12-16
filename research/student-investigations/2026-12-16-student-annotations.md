@@ -26,7 +26,11 @@ The student requested that future annotation questions use actual study data rat
 
 **Question-design correction (AI responsibility).** The assistant previously used hypothetical higher expression in severe asthma despite an existing table showing the opposite median ordering. The student's reasoning about overlapping distributions was valid for the hypothetical example; it was not an interpretation of observed patient distributions. Retain that answer as historical reasoning, not a completed interpretation of the actual severity data.
 
-**Replacement question — pending student answer.** In GSE89809, mild (n=14), moderate (n=13) and severe (n=11) groups have median ACQ 0.655, 1.286 and 2.714 and median SERPINB2 log2 signals 5.853, 5.590 and 3.746, respectively. All 13 zero-ICS records were mild, according to the [treatment sensitivity results](../../results/2026-12-01-serpinb2/README.md). What do these observed group patterns suggest, and can we distinguish severity-related differences from corticosteroid exposure using these results alone? Do not infer distribution overlap from medians alone.
+**Revised student reasoning (December 16).** The student observed that median SERPINB2 expression was lower in more severe groups (5.853, 5.590 and 3.746 log2 units). The student hypothesized a negative association with severity and wondered whether expression might be more closely related to control in mild asthma. After considering recorded corticosteroid exposure and the GSE4302 treatment result, the student recognized that treatment could influence expression and proposed comparing severe asthma patients receiving corticosteroids versus placebo.
+
+**Scientific feedback.** Within-group Spearman estimates were +0.425, −0.669 and −0.032, respectively; these do not establish a stronger association in mild asthma. Cross-sectional group medians do not show within-person disease progression. All 13 zero-ICS records were mild, limiting separation of severity and treatment exposure. A controlled comparison within severe asthma could investigate treatment effects; comparisons across severity strata, baseline and follow-up measurements, and ethical maintenance of necessary standard care would strengthen the design. No suitable additional dataset has yet been verified. These are proposed investigations, not completed analyses.
+
+**Status:** Revised question answered; original hypothetical reasoning retained above for transparency.
 
 ## 04 — Cross-cohort comparison
 
@@ -44,7 +48,11 @@ The student requested that future annotation questions use actual study data rat
 
 **Refined question — pending student answer.** Our 32 complete pairs show a between-arm mean expression-change difference of −1.532 log2 units (reported 95% CI −2.191 to −0.872). The original trial reported a baseline qPCR association with four-week FEV1 improvement (r=+0.53) and expression-change associations (r=−0.62 at four weeks, −0.65 at eight weeks). Distinguish what our analysis establishes from what the publication reports, and explain why a within-treatment-arm association does not by itself establish differential treatment benefit. These published values are recorded in the trial README; original supplementary data remain unverified.
 
-## 06 — Personal research synthesis (pending)
+## 06 — Sensitivity analysis (pending)
+
+Use the five actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md), one at a time. Distinguish single-record robustness from bootstrap uncertainty and external replication. Student answers remain pending.
+
+## 07 — Personal research synthesis (pending)
 
 After the revised evidence-grounded questions and outstanding sensitivity questions, ask the final synthesis question. The student has not yet answered: How did the original hypothesis change, what is the most important finding, and what did the student learn? Do not attribute a completed response to the student before it is provided.
 
