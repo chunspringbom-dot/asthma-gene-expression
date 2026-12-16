@@ -10,12 +10,13 @@ How closely does airway SERPINB2 expression track recent asthma control, and how
 |---|---|---|
 | GSE89809, 38 airway brushings | Spearman correlation with ACQ was −0.536 overall and −0.310 after centering ranks by recorded severity. | Accounting for severity weakened the association. The adjusted interval included zero. [Analysis](results/2026-12-01-serpinb2/severity-check.md) |
 | GSE143303, 42 severe asthma biopsies | Correlation was +0.29 (95% interval −0.02 to +0.56). | The estimate was uncertain. Tissue and eligibility differed between cohorts. [Tables and figure](results/2026-12-01-serpinb2/README.md) |
-| GSE4302, 32 paired participants | Mean one-week change in the fluticasone arm minus placebo was −1.532 log₂ units (95% CI −2.191 to −0.872). | This reproduces the published direction of the molecular response in the same trial. Individual symptom changes were unavailable. [Trial reanalysis](results/2026-12-02-gse4302-serpinb2/README.md) |
+| GSE4302, 32 paired participants | Mean one-week change in the fluticasone arm minus placebo was −1.532 log₂ units (95% CI −2.191 to −0.872). | This reproduces the published direction of the molecular response in the same trial. Linked individual FEV₁ and ACQ outcomes were unavailable. Published qPCR clinical correlations are separate prior evidence. [Trial reanalysis](results/2026-12-02-gse4302-serpinb2/README.md) |
 
 ## Explore the project
 
 - [Student's question](research/student-investigations/2026-11-25-classification-question.md) and [SERPINB2 selection](docs/decisions/DECISION-2026-12-01-serpinb2.md) document the scientific choices. AI assisted with calculations, code, and drafts.
 - [December 15 sensitivity check](results/2026-12-15-serpinb2-sensitivity/README.md) found weaker correlations after severity centering in all 38 omissions, with no sign reversals. The [latest handoff](docs/handoffs/2026-12-15-final-verification-to-student-annotation.md) gives five questions for student annotation. Final submission is December 23, 2026.
+- [December 16 consistency audit](docs/research/2026-12-16-research-consistency-audit.md) independently recalculated the committed point estimates and all 38 omissions; [student annotations 01–05](research/student-investigations/2026-12-16-student-annotations.md) record the student's reasoning separately from AI feedback. Final personal synthesis and remaining defense questions are open.
 - [Research timeline](docs/PROJECT_CHANGELOG.md) and [Remnant index](docs/REMNANT_GUIDE.md) trace earlier ideas and document why the scope changed.
 
 ## Repository structure
@@ -83,4 +84,4 @@ No stage is marked complete by adopting this plan. Published findings are distin
 
 Record source URLs, sample IDs, preprocessing, comparison direction, exclusions, settings/code, and results. Report null findings, multiple-testing adjustments where relevant, and limitations. Do not invent values, student authorship or analysis runs; no diagnostic, causal or treatment-prediction claims. Cite AI assistance and comply with applicable school/admission requirements. Check reuse terms before redistributing data; no license has been selected.
 
-SAT December 5 remains the priority. No mandatory work before the exam; aim for 3–4 hours/week afterwards if feasible. February 28, 2027 is a conditional portfolio target. A bounded educational reanalysis is acceptable if a distinct contribution cannot be supported.
+Historical planning note: the original schedule prioritized the December 5 SAT and a conditional February 28, 2027 portfolio target. The current submission deadline is December 23, 2026; see the current roadmap. A bounded educational reanalysis is acceptable if a distinct contribution cannot be supported.
