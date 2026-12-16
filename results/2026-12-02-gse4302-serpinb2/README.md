@@ -23,6 +23,17 @@ python analyze.py GSE4302_series_matrix.txt.gz pairs.csv
 
 ## Prior work
 
-Woodruff et al. reported downregulation of SERPINB2 with corticosteroid treatment in this same experiment in 2007. This is an independent reanalysis of the same public data, which agrees with the reported direction and displays a reproducible single-probe effect estimate and uncertainty interval. Their qPCR correlations with clinical lung function improvement are prior findings. The project's two-cohort ACQ work addresses a separate question about recent control and variation with severity.
+Woodruff et al. reported downregulation of SERPINB2 with corticosteroid treatment in this same experiment in 2007. This is an independent reanalysis of the same public data, which agrees with the reported direction and displays a reproducible single-probe effect estimate and uncertainty interval. The project's two-cohort ACQ work addresses a separate question about recent control and variation with severity.
+
+### Clinical follow-up in the original trial
+
+Woodruff et al. (2007) reported that a larger decrease in qPCR-measured SERPINB2 expression was associated with a larger increase in FEV₁ within the fluticasone arm. Expression change was calculated as week one minus baseline.
+
+| FEV₁ follow-up | Pearson r | Reported p |
+|---|---:|---:|
+| Week 4 | −0.62 | 0.010 |
+| Week 8 | −0.65 | 0.009 |
+
+These are published within-arm correlations from the same trial. Our paired microarray table contains expression and treatment assignment. It lacks linked participant-level FEV₁ and ACQ measurements, so we could not recalculate the FEV₁ correlations or test the association with symptom improvement. Access to the original supplement could not be verified during this review. The published correlations alone do not establish a predictive biomarker.
 
 [Original publication](https://doi.org/10.1073/pnas.0707413104) · [GEO record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE4302) · [Pair table](pairs.csv) · [Analysis script](analyze.py)
