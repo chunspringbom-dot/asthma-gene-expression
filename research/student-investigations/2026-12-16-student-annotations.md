@@ -2,6 +2,10 @@
 
 These notes distinguish the student's responses in the guided discussion (translated and paraphrased from Korean) from subsequent scientific feedback. AI assisted in English drafting and checking; the student did not independently write the English wording. The notes are a record of learning, not a claim that every scientific qualification originated with the student.
 
+## Evidence-grounded question policy (December 16 correction)
+
+The student requested that future annotation questions use actual study data rather than invented examples. Before asking, inspect the relevant committed table or source, identify the cohort, denominator, endpoint, units and uncertainty where applicable, and distinguish observed results, published findings and hypotheses. Do not present hypothetical values as research evidence. Preserve original student answers; mark revised questions unanswered until the student responds. Ask one question at a time in discussion.
+
 ## 01 — Research motivation
 
 **Student reasoning.** Symptoms have underlying causes. I wondered whether differences in gene expression could help explain why people with similar symptoms might need different medicines.
@@ -20,11 +24,17 @@ These notes distinguish the student's responses in the guided discussion (transl
 
 **Scientific feedback.** The coefficient moved from −0.536 to −0.310 and remained negative. The actual GSE89809 group median expression signals (mild 5.853, moderate 5.590, severe 3.746 log2) show a lower, not higher, median in the severe group. The higher-severe example was hypothetical. Group comparisons are descriptive and do not establish causation, classification performance or a treatment-independent marker. The centered interval includes zero; all 38 single-record omissions retained attenuation, which is a robustness check rather than independent validation. See [severity analysis](../../results/2026-12-01-serpinb2/severity-check.md) and [sensitivity check](../../results/2026-12-15-serpinb2-sensitivity/README.md).
 
+**Question-design correction (AI responsibility).** The assistant previously used hypothetical higher expression in severe asthma despite an existing table showing the opposite median ordering. The student's reasoning about overlapping distributions was valid for the hypothetical example; it was not an interpretation of observed patient distributions. Retain that answer as historical reasoning, not a completed interpretation of the actual severity data.
+
+**Replacement question — pending student answer.** In GSE89809, mild (n=14), moderate (n=13) and severe (n=11) groups have median ACQ 0.655, 1.286 and 2.714 and median SERPINB2 log2 signals 5.853, 5.590 and 3.746, respectively. All 13 zero-ICS records were mild, according to the [treatment sensitivity results](../../results/2026-12-01-serpinb2/README.md). What do these observed group patterns suggest, and can we distinguish severity-related differences from corticosteroid exposure using these results alone? Do not infer distribution overlap from medians alone.
+
 ## 04 — Cross-cohort comparison
 
 **Student reasoning.** Tissue collection and classification criteria differed, so I did not consider the two cohorts equivalent populations. I thought it was premature to reject the hypothesis solely because the datasets disagreed.
 
 **Scientific feedback.** Noncomparability limits interpretation but is not evidence in favor of the hypothesis. The negative pooled estimate did not persist in the severe-only brushing subset (−0.032); the severe biopsy point estimate (+0.294) was also uncertain. Both severe-only intervals include zero. Generalizability is not demonstrated, and the different signs should be reported without claiming a biological reversal.
+
+**Refined question — pending student answer.** Compare the severe-only brushing estimate (n=11, rho −0.032, 95% interval −0.731 to +0.625) with the severe biopsy estimate (n=42, rho +0.294, −0.016 to +0.558), rather than relying on the pooled-versus-severe comparison. What can their different point estimates and uncertainty establish about generalizability? See [summary table](../../results/2026-12-01-serpinb2/summary.csv).
 
 ## 05 — Steroid response
 
@@ -32,8 +42,10 @@ These notes distinguish the student's responses in the guided discussion (transl
 
 **Scientific feedback.** Our analysis compared paired expression changes, not a subset selected for expression. It shows a treatment-associated molecular response in the same trial previously published by Woodruff et al. (2007). The paper reports qPCR expression-change correlations with FEV1 improvement at four weeks (r=−0.62, p=0.010) and eight weeks (r=−0.65, p=0.009), as well as a baseline-expression association at four weeks (r=+0.53, p=0.027). These are published within-treatment-arm findings, not our computed clinical results. FEV1 is lung function rather than a symptom score; linked individual FEV1 and ACQ measurements were not available in our table. A predictive biomarker would require evidence that pretreatment expression modifies clinical benefit relative to a comparator, followed by validation. See [trial analysis](../../results/2026-12-02-gse4302-serpinb2/README.md).
 
+**Refined question — pending student answer.** Our 32 complete pairs show a between-arm mean expression-change difference of −1.532 log2 units (reported 95% CI −2.191 to −0.872). The original trial reported a baseline qPCR association with four-week FEV1 improvement (r=+0.53) and expression-change associations (r=−0.62 at four weeks, −0.65 at eight weeks). Distinguish what our analysis establishes from what the publication reports, and explain why a within-treatment-arm association does not by itself establish differential treatment benefit. These published values are recorded in the trial README; original supplementary data remain unverified.
+
 ## 06 — Personal research synthesis (pending)
 
-The student has not yet answered the final synthesis question: How did the original hypothesis change, what is the most important finding, and what did the student learn? Do not attribute a completed response to the student before it is provided.
+After the revised evidence-grounded questions and outstanding sensitivity questions, ask the final synthesis question. The student has not yet answered: How did the original hypothesis change, what is the most important finding, and what did the student learn? Do not attribute a completed response to the student before it is provided.
 
 The [research consistency audit](../../docs/research/2026-12-16-research-consistency-audit.md) contains the AI-assisted evidence synthesis. The separate five sensitivity-plot interpretation questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md) are not all answered by this record.
