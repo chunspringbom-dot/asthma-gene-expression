@@ -27,6 +27,7 @@ This is an **event timeline**, not a list of claimed scientific achievements. Ea
 | **2026-12-02** | Completed the paired GSE4302 expression comparison and organized earlier project directions in Remnant. | [Trial results](../results/2026-12-02-gse4302-serpinb2/README.md), [research story](RESEARCH_STORY.md), [archive index](REMNANT_GUIDE.md) | Leave-one-out check and final materials pending. |
 | **2026-12-15** | Reproduced GSE89809 estimates and ran all 38 single deletions with AI assistance. | [Sensitivity analysis](../results/2026-12-15-serpinb2-sensitivity/README.md), [handoff](handoffs/2026-12-15-final-verification-to-student-annotation.md), [roadmap v1.6](PROJECT_ROADMAP.md) | 38/38 attenuated, no sign reversals. Student interpretation pending. |
 | **2026-12-16** | Recalculated committed point estimates and all 38 omissions; checked Woodruff 2007 main-text clinical correlations; documented student reasoning 01–05 separately from AI feedback. | [Consistency audit](research/2026-12-16-research-consistency-audit.md), [annotations](../research/student-investigations/2026-12-16-student-annotations.md) | Table-level checks completed; final personal synthesis, remaining defense questions and source extraction/metadata checks open |
+| **2026-12-17** | Adopted student-authorship documentation: preserve Korean originals, separate student-written English reflections from AI-assisted annotations, and record guided corrections. Revised annotations 03–05 retained; Q6-1 and Q6-2 documented. | [Workflow](../research/student-investigations/README.md), [Korean originals](../research/student-investigations/student-original-responses-ko.md), [English reflections](../research/student-investigations/student-written-reflections-en.md), [annotations](../research/student-investigations/2026-12-16-student-annotations.md) | Documentation updated; English reflections, Q6-3 onward and final synthesis pending; no new scientific analysis claimed |
 
 ## November 4, 2026 — Asthma-only roadmap correction
 
@@ -84,3 +85,8 @@ The earlier asthma–control and Q9 subgroup questions left several possible out
 - **Next milestone:** 2026-12-13 post-SAT re-entry review; 2026-12-20 target for metadata/primary contrast, subject to feasibility.
 
 Primary sources: [Original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4407484/) · [GSE67472](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67472).
+
+
+## December 17, 2026 — Student authorship and annotation workflow
+
+The student proposed retaining original answers and agreed to write separate English reflections in their own words. Korean originals are preserved with spelling and initial misconceptions; earlier recovered responses are identified as retrospective. AI-assisted English paraphrases and scientific feedback remain explicitly separate. The new English file is a pending scaffold, not evidence of completed student writing. Q6-1 and Q6-2 are documented, including the initial uncertainty and subsequent explanation of severity-centered ranks. Earlier research records remain unchanged. This is a documentation and learning-workflow change, not a new scientific finding.
