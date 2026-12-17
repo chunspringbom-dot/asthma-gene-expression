@@ -94,7 +94,15 @@ The student requested that future annotation questions use actual study data rat
 
 **Scientific feedback.** Leave-one-out assesses sensitivity to individual deletions; bootstrap estimates sampling uncertainty under its resampling assumptions. A bootstrap interval need not be wider or include zero in every analysis. Here the interval includes zero, so the adjusted population association's direction is not firmly established despite robustness to single deletion. No new analysis was performed. English terminology feedback was given separately without editing the original answer.
 
-**Status:** Q6-1 through Q6-4 answered. Q6-5 pending. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
+### Q6-5 — Evidence-limited conclusion
+
+**Initial student reasoning.** The student initially described SERPINB2 as a biomarker capable of predicting steroid response, exceeding the available evidence.
+
+**Revised student reasoning.** In the student's own English revision, preserved verbatim alongside the initial answer in [English reflections](student-written-reflections-en.md), the student described SERPINB2 as a candidate biomarker, summarized attenuation after severity adjustment and single-deletion robustness, noted expression reduction after steroid treatment, explicitly rejected a definitive predictive biomarker claim, and proposed investigation of other factors and symptom improvement.
+
+**Scientific feedback.** GSE89809 pooled and severity-centered estimates were −0.536 and −0.310; both remained negative in all 38 single deletions, and attenuation persisted. This assesses robustness, not proof; the adjusted 95% bootstrap interval (−0.569 to +0.022) includes zero. Severe-only cross-cohort estimates did not establish a consistent association. In GSE4302, mean expression change was −1.324 log2 in fluticasone versus +0.208 in placebo; the comparison is a molecular endpoint and does not establish clinical prediction. Published FEV1 correlations are separate evidence. The student's reference to additional analysis describes a student-directed, AI-implemented analysis, not independent coding. Future symptom linkage and other explanatory factors remain proposed work.
+
+**Status:** Q6-1 through Q6-5 answered; scientific qualifications recorded. Student-authored English reflections for earlier questions remain pending. No new analysis was conducted. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
 
 ## 07 — Personal research synthesis (pending)
 
