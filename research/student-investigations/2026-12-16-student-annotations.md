@@ -84,7 +84,17 @@ The student requested that future annotation questions use actual study data rat
 
 **Scientific feedback.** All 38 leave-one-out analyses retained attenuation, with differences ranging from +0.1996 to +0.2696. This supports robustness to single-record deletion, not a quantified probability that one patient caused the result. Comparable methods may help replication but do not guarantee it; cohort composition, tissue, treatment and measurement conditions can also differ. No external replication was performed here.
 
-**Status:** Q6-1 through Q6-3 answered. Q6-4 onward pending. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
+### Q6-4 — Robustness versus statistical uncertainty
+
+**Initial student reasoning.** The student was uncertain and suggested that the confidence interval might need to cover a wider range than the observed results.
+
+**Guided learning.** The committed severity analysis uses 10,000 stratified bootstrap draws, sampling paired observations with replacement within each severity category while retaining group sizes of 14, 13 and 11. Leave-one-out instead removes exactly one of the 38 observations per iteration. The centered leave-one-out estimates range from −0.364 to −0.246, whereas the reported centered 95% bootstrap interval is −0.569 to +0.022.
+
+**Revised student reasoning.** In the [student-authored English response](student-written-reflections-en.md), the student distinguished the purposes and sampling methods, recognized that bootstrap samples may repeat or omit observations, and concluded that the results do not contradict each other.
+
+**Scientific feedback.** Leave-one-out assesses sensitivity to individual deletions; bootstrap estimates sampling uncertainty under its resampling assumptions. A bootstrap interval need not be wider or include zero in every analysis. Here the interval includes zero, so the adjusted population association's direction is not firmly established despite robustness to single deletion. No new analysis was performed. English terminology feedback was given separately without editing the original answer.
+
+**Status:** Q6-1 through Q6-4 answered. Q6-5 pending. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
 
 ## 07 — Personal research synthesis (pending)
 
