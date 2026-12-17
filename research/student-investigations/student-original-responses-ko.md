@@ -62,7 +62,19 @@ Q6-2는 내가 제대로 모르고 이해하지못한 내용에 대해서 묻고
 
 왜냐하면 평균순위 파이를 제거함으로써 그환자가 자기 증상에 따라 분류된카테고리에서의 평균값과의 차이를 계산할수있고, 이방식은 다른 카테고리의 환자와 비교함으로써 자칫 데이터의 값을 과장시키거나 축소시킬수있는 여지를 줄일수있다.
 
-### Q6-3 onward
+### Q6-3
+
+Answered directly in English; see [student-written reflections](student-written-reflections-en.md).
+
+### Q6-4 — Before explanation
+
+잘모르겠어 그런데 95%신뢰구간은 실제 결과보다 더 넓은 값을 포함해야하니까 그렇게 된것 아닐까?
+
+### Q6-4 — After explanation
+
+Answered directly in English; see [student-written reflections](student-written-reflections-en.md).
+
+### Q6-5
 
 Pending.
 
