@@ -2,6 +2,10 @@
 
 These notes distinguish the student's responses in the guided discussion (translated and paraphrased from Korean) from subsequent scientific feedback. AI assisted in English drafting and checking; the student did not independently write the English wording. The notes are a record of learning, not a claim that every scientific qualification originated with the student.
 
+## Authorship workflow (December 17)
+
+See [original Korean responses](student-original-responses-ko.md), [student-written English reflections](student-written-reflections-en.md) and [workflow guide](README.md). English reasoning in this annotation file remains AI-assisted paraphrasing, not student-authored English. The student will write separate English reflections after the guided discussion.
+
 ## Evidence-grounded question policy (December 16 correction)
 
 The student requested that future annotation questions use actual study data rather than invented examples. Before asking, inspect the relevant committed table or source, identify the cohort, denominator, endpoint, units and uncertainty where applicable, and distinguish observed results, published findings and hypotheses. Do not present hypothetical values as research evidence. Preserve original student answers; mark revised questions unanswered until the student responds. Ask one question at a time in discussion.
@@ -56,9 +60,25 @@ The student requested that future annotation questions use actual study data rat
 
 **Status:** Revised question answered.
 
-## 06 — Sensitivity analysis (pending)
+## 06 — Sensitivity analysis (in progress)
 
-Use the five actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md), one at a time. Distinguish single-record robustness from bootstrap uncertainty and external replication. Student answers remain pending.
+### Q6-1 — Purpose of leave-one-out analysis
+
+**Student reasoning (AI-assisted paraphrase).** The student understood that omitting one patient at a time examines how much each observation influences the overall correlation, and wondered whether an influential observation could prevent the estimate from representing the dataset adequately.
+
+**Scientific feedback.** A single observation does not have its own correlation coefficient. Leave-one-out analysis tests robustness rather than directly improving accuracy. Across all 38 deletions, attenuation persisted and neither correlation reversed sign.
+
+### Q6-2 — Severity-centered ranks
+
+**Initial student reasoning.** The student suspected that combining groups could strengthen the pooled negative association but explicitly acknowledged not understanding the implemented adjustment.
+
+**Guided learning.** The assistant reopened the committed [script](../../results/2026-12-01-serpinb2/severity_check.py) and [patient table](../../results/2026-12-01-serpinb2/patients.csv). The method ranks both variables across all 38 observations, subtracts each severity group's mean rank separately for each variable, then correlates the residual ranks. For example, GSM2389949 had ACQ rank 34 minus severe-group mean 31 = +3; expression rank 21 minus severe-group mean 11.636 = +9.364.
+
+**Revised student reasoning (AI-assisted paraphrase).** Subtracting the group mean rank expresses each observation relative to its own severity category, reducing the influence of between-group differences that might strengthen or weaken the pooled association.
+
+**Scientific feedback.** This removes differences in group mean ranks, not all confounding; it retains all 38 observations. The estimate changed from −0.536 to −0.310. The attenuation does not establish a causal contribution of severity.
+
+**Status:** Q6-1 and Q6-2 answered. Q6-3 onward pending. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
 
 ## 07 — Personal research synthesis (pending)
 
