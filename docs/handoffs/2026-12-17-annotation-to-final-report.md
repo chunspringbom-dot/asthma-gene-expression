@@ -1,5 +1,7 @@
 # Handoff — December 17 to December 18, 2026
 
+**Schedule superseded:** Presentation is now December 22; use [roadmap v1.7](../PROJECT_ROADMAP.md) for the maximum 10-hour plan (Fri 1h, Sat up to 1h, Sun 3h, Mon up to 5h). Finish presentation materials Dec 21. The earlier proposed schedule below is historical.
+
 ## Resume point
 
 Student requested a break after completing guided Annotation 06. Resume with Annotation 07, not another analysis or repeated Q6 questions.
@@ -22,7 +24,7 @@ Student requested a break after completing guided Annotation 06. Resume with Ann
 - [Authorship workflow](../../research/student-investigations/README.md)
 - [Defense concepts and numeric anchors](../presentation/2026-12-17-defense-concept-guide.md)
 - [Consistency audit](../research/2026-12-16-research-consistency-audit.md)
-- [Roadmap v1.6](../PROJECT_ROADMAP.md)
+- [Active roadmap v1.7](../PROJECT_ROADMAP.md)
 - [Slide draft](../presentation/serpinb2-presentation.html) and [speaker notes](../presentation/serpinb2-speaker-notes.md)
 
 ## Next steps in priority order
