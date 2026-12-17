@@ -29,6 +29,7 @@ This is an **event timeline**, not a list of claimed scientific achievements. Ea
 | **2026-12-16** | Recalculated committed point estimates and all 38 omissions; checked Woodruff 2007 main-text clinical correlations; documented student reasoning 01–05 separately from AI feedback. | [Consistency audit](research/2026-12-16-research-consistency-audit.md), [annotations](../research/student-investigations/2026-12-16-student-annotations.md) | Table-level checks completed; final personal synthesis, remaining defense questions and source extraction/metadata checks open |
 | **2026-12-17** | Adopted student-authorship documentation: preserve Korean originals, separate student-written English reflections from AI-assisted annotations, and record guided corrections. Revised annotations 03–05 retained; Q6-1 and Q6-2 documented. | [Workflow](../research/student-investigations/README.md), [Korean originals](../research/student-investigations/student-original-responses-ko.md), [English reflections](../research/student-investigations/student-written-reflections-en.md), [annotations](../research/student-investigations/2026-12-16-student-annotations.md) | Documentation updated; English reflections, Q6-3 onward and final synthesis pending; no new scientific analysis claimed |
 | **2026-12-17** | Completed guided Q6-3 through Q6-5, preserved student-authored English originals and revisions, prepared defense concept guide and next-session handoff. | [Annotations](../research/student-investigations/2026-12-16-student-annotations.md), [defense guide](presentation/2026-12-17-defense-concept-guide.md), [handoff](handoffs/2026-12-17-annotation-to-final-report.md) | Annotation 07 and earlier English reflections pending; final report/PDF/slides pending; proposed schedule adjustment, roadmap unchanged; no new scientific analysis |
+| **2026-12-17** | Student moved presentation to Dec 22 and specified a maximum 10-hour preparation budget. | [Roadmap v1.7](PROJECT_ROADMAP.md), [decision](decisions/DECISION-2026-12-17-dec22-presentation.md) | Schedule revised; presentation-ready by Dec 21; Dec 23 formal submission unchanged unless confirmed; no new analysis |
 
 ## November 4, 2026 — Asthma-only roadmap correction
 
@@ -96,3 +97,8 @@ The student proposed retaining original answers and agreed to write separate Eng
 ## December 17, 2026 — Guided interpretation to final deliverables
 
 Q6-3 through Q6-5 were answered, with initial and revised English conclusions preserved separately from AI feedback. The student requested a break and a handoff. The defense concept guide and continuation note prioritize accurate interpretation, attribution and report/presentation completion. The proposed remaining schedule retains December 20 internal completion and December 23 submission; roadmap v1.6 is unchanged pending approval. Annotation 07 and earlier English reflections remain pending. No new analysis or clinical validation was performed.
+
+
+## December 17, 2026 — Presentation advanced
+
+The student moved the presentation to December 22 and supplied a maximum ten-hour time budget. Roadmap v1.7 supersedes the earlier proposed schedule; v1.6 is archived. Formal submission remains December 23 unless changed separately. Prioritize report, slides and defense over new analyses or perfect reflections.
