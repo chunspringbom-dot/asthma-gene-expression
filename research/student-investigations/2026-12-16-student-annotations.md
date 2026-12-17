@@ -78,7 +78,13 @@ The student requested that future annotation questions use actual study data rat
 
 **Scientific feedback.** This removes differences in group mean ranks, not all confounding; it retains all 38 observations. The estimate changed from −0.536 to −0.310. The attenuation does not establish a causal contribution of severity.
 
-**Status:** Q6-1 and Q6-2 answered. Q6-3 onward pending. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
+### Q6-3 — Single-observation robustness and external replication
+
+**Student reasoning.** In the student's own English response (preserved verbatim in [English reflections](student-written-reflections-en.md#q6-3--student-authored-english-response-verbatim)), the student recognized that all 38 deletions preserved the direction of attenuation despite differences in magnitude, distinguished this finding from replication in other datasets, and hypothesized similar results under comparable methods.
+
+**Scientific feedback.** All 38 leave-one-out analyses retained attenuation, with differences ranging from +0.1996 to +0.2696. This supports robustness to single-record deletion, not a quantified probability that one patient caused the result. Comparable methods may help replication but do not guarantee it; cohort composition, tissue, treatment and measurement conditions can also differ. No external replication was performed here.
+
+**Status:** Q6-1 through Q6-3 answered. Q6-4 onward pending. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
 
 ## 07 — Personal research synthesis (pending)
 
