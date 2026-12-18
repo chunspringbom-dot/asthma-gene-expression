@@ -60,7 +60,7 @@ The student requested that future annotation questions use actual study data rat
 
 **Status:** Revised question answered.
 
-## 06 — Sensitivity analysis (in progress)
+## 06 — Sensitivity analysis (guided questions complete)
 
 ### Q6-1 — Purpose of leave-one-out analysis
 
@@ -104,8 +104,34 @@ The student requested that future annotation questions use actual study data rat
 
 **Status:** Q6-1 through Q6-5 answered; scientific qualifications recorded. Student-authored English reflections for earlier questions remain pending. No new analysis was conducted. Continue the actual-data questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md). Distinguish single-record robustness from bootstrap uncertainty and external replication.
 
-## 07 — Personal research synthesis (pending)
+## 07 — Personal research synthesis (December 18, 2026)
 
-After the revised evidence-grounded questions and outstanding sensitivity questions, ask the final synthesis question. The student has not yet answered: How did the original hypothesis change, what is the most important finding, and what did the student learn? Do not attribute a completed response to the student before it is provided.
+**Authorship:** All four questions were answered by the student in Korean. The [verbatim Korean responses](student-original-responses-ko.md#07--final-synthesis-december-18-2026) are the primary record. The English paragraphs below are AI-assisted paraphrases, not student-written English. Scientific feedback and qualifications are explicitly separate. No new analyses or findings were generated in this session.
 
-The [research consistency audit](../../docs/research/2026-12-16-research-consistency-audit.md) contains the AI-assisted evidence synthesis. The separate five sensitivity-plot interpretation questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md) are not all answered by this record.
+### 07-1 — Initial thinking and research motivation
+
+**Student reasoning (AI-assisted paraphrase).** The student recalls starting with very limited knowledge of asthma, gene-expression biomarkers, correlation, statistical methods, and GitHub, and using a repository framework initially supplied by the teacher. Reading a paper on COPD and asthma-like features prompted curiosity about whether patients could show patterns of gene expression related to clinical differences. The student wondered whether conventional disease labels, many of which were established before modern molecular knowledge, could be supplemented by molecular subtyping to help clinicians choose more timely and accurate treatments. The student expected distinct underlying problems even among people sharing an asthma diagnosis, while assuming similar symptoms and severity would often lead to similar medications. The student retrospectively places the formation of this research interest around the October 27 discussion about whether reading and reproducing previous research was valuable.
+
+**Scientific and historical feedback.** Phenotypes are observable features; endotypes are mechanistically defined subtypes, and precision medicine can incorporate more than molecular data. Molecular information may complement rather than replace existing disease classifications. Asthma diagnosis is not established by blood testing alone. Gene expression may reflect causes, consequences, treatment exposure, or other factors; reliable patient classification and improved clinical outcomes would require separate validation. The [October 27 decision](../../docs/decisions/DECISION-2026-10-27-reproduction-to-independent-research.md) and [timeline](../../docs/PROJECT_CHANGELOG.md) corroborate the questioning of reproduction and the staged shift toward independent questions; the exact personal motivation and its timing are retrospective student testimony, not independently documented as a finalized question on that date.
+
+### 07-2 — Change in perspective
+
+**Student reasoning (AI-assisted paraphrase).** The student was surprised by the number of genes and biological variables, and came to understand why scientific papers frequently qualify their conclusions. Learning about correlation, difficulty of defining biomarker thresholds, and changes in estimates when considering severity fostered respect for earlier researchers. The student reports developing a habit of considering limitations, uncertainty, and possible additional checks when interpreting a result.
+
+**Scientific feedback.** Qualified language should match the strength of evidence; an association is not a causal finding or a validated clinical prediction. Gene expression does not universally decrease with symptom improvement; different genes can change in different directions or not change. The committed GSE89809 results (38 records, pooled Spearman −0.536, severity-centered rank correlation −0.310, severe-only −0.032) illustrate how analytic method and sample selection affect estimates. The adjusted 95% bootstrap interval includes zero, and the attenuation does not establish severity as a causal explanation. These are existing results, not new computations in this session.
+
+### 07-3 — Most important lesson
+
+**Student reasoning (AI-assisted paraphrase).** The student would advise their earlier self to keep trying when the project feels unclear, to treat uncertainty and unsuccessful attempts as part of the learning process rather than simply failure, and to bring intermediate work to the teacher after trying to understand it personally. Unlike reading a completed paper, directing a research project required repeatedly asking why, engaging with difficult concepts, and interpreting unfamiliar results. The student felt proud of the resulting work and sees personal curiosity and question formation as the central contribution. Even when using AI, the student emphasizes understanding the context, meaning and limitations of data, and identifying possible checks and extensions.
+
+**Feedback.** Curiosity, persistence, seeking feedback after an independent attempt, and critically examining unexpected results are valuable. The student must also take responsibility for understanding the methods and checking the interpretation and validation rather than delegating those judgments entirely to AI. In this project, the teacher provided initial structural guidance; the student directed questions, hypotheses, interpretation and follow-up proposals; AI assisted with explanations, analysis implementation, calculations and documentation. Student ownership of research direction is not a claim of independent coding or unassisted analysis. The student's account of working independently describes an approach to learning, not absence of teacher or AI support.
+
+### 07-4 — Future investigation
+
+**Student reasoning (AI-assisted paraphrase).** Because collecting experimental data personally is difficult as a student, the student wants to independently reproduce and verify the existing analysis in the future, characterize SERPINB2 beyond its present status as a candidate biomarker, and ask whether it is the best candidate compared with other genes. The student also wants to investigate longitudinal gene-expression changes and asthma exacerbation prediction, gene-specific relationships with asthma, and molecular patient classification, with the long-term aspiration of faster, more precise treatment and fewer adverse effects.
+
+**Scientific feedback.** Secondary data analysis can be an active research contribution; personal reproduction and independent cohort validation are distinct goals. A biomarker's suitability depends on a prespecified purpose, comparator, clinical endpoint and validation design. Exacerbation prediction would require longitudinal linked measurements and prospectively or externally validated predictive performance. Molecular classification requires clinical utility and validation; the current project does not establish this or side-effect-free treatment. Future hypotheses should be tested, not presumed true. None of these proposed extensions has been completed or authorized as part of the current submission.
+
+**Status (December 18):** Annotation 07-1 through 07-4 answered in Korean; guided annotations 01–07 are complete. The student reported that the planned 15-minute Annotation 07 block took approximately 60 minutes, exhausting the Friday research budget. At the student's instruction, all remaining student-authored English reflections (01–05, Q6-1/2, and 07) are explicitly deferred until after the December 22 presentation, not waived or AI-generated. The current priority is the final report, PDF, five-minute presentation and defense. See [roadmap v1.8](../../docs/PROJECT_ROADMAP.md) and [December 18 handoff](../../docs/handoffs/2026-12-18-annotation-complete-to-final-deliverables.md).
+
+The [research consistency audit](../../docs/research/2026-12-16-research-consistency-audit.md) contains the AI-assisted evidence synthesis. The separate five sensitivity-plot interpretation questions in the [December 15 handoff](../../docs/handoffs/2026-12-15-final-verification-to-student-annotation.md) are not all answered by this record; address outstanding defense topics during the rehearsal if time allows.

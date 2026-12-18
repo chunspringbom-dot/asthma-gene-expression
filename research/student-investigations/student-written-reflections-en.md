@@ -2,25 +2,27 @@
 
 Reserved for English reflections written directly by the student after guided discussion. No AI-generated translation is presented as student-written English. Preserve the student's wording; record any later editing separately. Entries are marked individually; original student wording is preserved.
 
+**December 18 schedule decision:** All outstanding student-authored English entries (01–05, Q6-1/2, and 07) are deferred until after the December 22 presentation. Existing English originals and revisions remain unchanged. No AI-generated substitute or implied completion. See the [revised roadmap](../../docs/PROJECT_ROADMAP.md).
+
 ## 01 — Research motivation
 
-Pending student-authored English response.
+Pending student-authored English response; deferred until after the December 22 presentation.
 
 ## 02 — Candidate selection
 
-Pending student-authored English response.
+Pending student-authored English response; deferred until after the December 22 presentation.
 
 ## 03 — Severity and corticosteroid exposure
 
-Pending student-authored English response.
+Pending student-authored English response; deferred until after the December 22 presentation.
 
 ## 04 — Cross-cohort comparison
 
-Pending student-authored English response.
+Pending student-authored English response; deferred until after the December 22 presentation.
 
 ## 05 — Steroid response
 
-Pending student-authored English response.
+Pending student-authored English response; deferred until after the December 22 presentation.
 
 ## 06 — Sensitivity analysis
 
@@ -40,8 +42,8 @@ Seraphin is a gene which would serve as a Biomarker. The expression level of thi
 
 our finding suggest that SeraphinB-2 is a candidate Biomarker.  We analyzed the relationship between this gene and ACQ and found negative relationship between ACQ and SeraphinB-2 expression. I made additional analyzation which includes categorizing based on severity. When we considered it, the relativity decreased in size, but they were still negative. We proved this data using leave one-out. As a result we proved that eliminating one patient does not change negative inclination, and that all of the 38 samples indicates negative relationship. We also found that people with steroid treatment decreased in expression of this gene. However, we can not conclude that Seraphin B-2 is a Biomarker which indicates greater improvements after steroid treatment. Further investigation is needed to find whether there are other factors except for SeraphinB-2 expression drop after steroid treatment and investigate how the drop of SeraphinB-2 is related to actual imrpovement in symptoms.
 
-Q6-1 and Q6-2 English reflections remain pending. Q6-5 scientific feedback is recorded separately. See the scientific annotations for feedback; this original has not been edited.
+Q6-1 and Q6-2 English reflections remain pending and are deferred until after the December 22 presentation. Q6-5 scientific feedback is recorded separately. See the scientific annotations for feedback; this original has not been edited.
 
 ## 07 — Final synthesis
 
-Pending student-authored English response.
+Pending student-authored English response; deferred until after the December 22 presentation.
