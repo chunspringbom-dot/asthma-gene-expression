@@ -2,67 +2,113 @@
 
 Chanyoung Kang | DICS Grade 11 Capstone | December 22, 2026
 
-Five-minute target. English draft based on the final report. Rehearse aloud and adapt the wording into your own language; times are estimates.
+Revised 12-slide presentation, five-minute target. English draft based on the final report. Rehearse aloud and adapt the wording into your own language; timing is estimated.
 
-## Slide 1 — Introduction
+## Slide 1 — Airway SERPINB2 Expression in Asthma
 
-0:00–0:20. Hello, my research began with a question about how the same disease can have different biological characteristics. I focused on a gene called SERPINB2 in asthma and investigated its relationship with clinical control and corticosteroid response.
+0:00–0:15. Hello. My research started with a question about why people with the same disease may have different biology. I investigated SERPINB2 expression in asthma.
 
 **Sources**
 
 - https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
 
-## Slide 2 — Research motivation
+## Slide 2 — October: could one diagnosis hide different biology?
 
-0:20–1:05. The original paper made me question whether a clinical diagnosis captures all of the underlying biology. I narrowed my question to asthma and chose SERPINB2 after exploring candidate genes, so this selection was exploratory. ACQ measures recent asthma control: a higher score means worse control. Gene expression describes how much RNA is measured for a particular gene. I asked whether these two measurements move together and whether the relationship changes across patient groups.
+0:15–0:35. I started by reading a COPD paper. A type 2 expression signature was associated with lower lung function, rather than simply asthma history. This made me wonder whether molecular subtypes could complement conventional diagnoses.
 
 **Sources**
 
 - https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
 - https://doi.org/10.1164/rccm.201408-1458OC
-- https://doi.org/10.1073/pnas.0707413104
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/research/student-investigations/2026-12-16-student-annotations.md
 
-## Slide 3 — Severity-centered analysis
+## Slide 3 — November: from disease labels to asthma control
 
-1:05–2:00. I expected an inflammatory gene to track worse asthma control, but the pooled correlation was negative. Spearman compares ranks rather than the original numerical scale. I kept all 38 records and removed the differences in mean ranks between recorded severity groups for both variables. The correlation weakened from minus 0.536 to minus 0.310. Its confidence interval includes zero. This suggests that the pooled pattern partly reflects group differences, but it does not prove that severity is the cause or remove every confounder.
+0:35–0:55. I narrowed the question to asthma because individual ACQ scores and airway expression data were available. I initially expected higher inflammatory expression to accompany worse control. The analysis ultimately used the full ACQ range rather than a cutoff.
 
 **Sources**
 
-- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/results/2026-12-01-serpinb2/severity-check.md
 - https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/research/student-investigations/2026-12-16-student-annotations.md
 
-## Slide 4 — Severe-only comparison
+## Slide 4 — December: selecting SERPINB2
 
-2:00–2:35. In the severe brushing subset, the estimate was almost zero. In a separate severe biopsy cohort, it was positive. Both intervals include zero, and the samples differ in tissue and eligibility. The 11 severe brushing samples are part of the original 38. We cannot conclude that the association truly changes direction or generalizes to another cohort.
+0:55–1:15. Previous work identified POSTN, CLCA1 and SERPINB2 as a type 2 gene signature. I selected SERPINB2 after inspecting initial patterns. That made it a candidate for deeper analysis, but does not establish that it is the best gene.
 
 **Sources**
 
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://doi.org/10.1073/pnas.0707413104
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/research/student-investigations/2026-12-16-student-annotations.md
+
+## Slide 5 — The first result contradicted my expectation
+
+1:15–1:35. The pooled Spearman correlation was negative, contrary to my initial hypothesis. I asked whether severity, cohort differences or medication could explain the pattern.
+
+**Sources**
+
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/research/student-investigations/2026-12-16-student-annotations.md
+
+## Slide 6 — Severe-only estimates remain uncertain
+
+1:35–2:00. The severe brushing subset gave a near-zero estimate, while the severe biopsy cohort gave a positive estimate. Both confidence intervals include zero. Because specimens and criteria differ, these estimates establish neither a reversal nor generalizability.
+
+**Sources**
+
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
 - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89809
 - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143303
-- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
 
-## Slide 5 — Leave-one-out sensitivity analysis
+## Slide 7 — Severity centering weakens the association
 
-2:35–3:15. I wondered whether one unusual sample might be driving the change. We removed each record once and recalculated both correlations. Every omission preserved attenuation. The differences ranged from about 0.200 to 0.270. This supports stability within the observed table. It is not independent validation, and the range is not a confidence interval. The centered population-level association remains uncertain.
-
-**Sources**
-
-- https://github.com/chunspringbom-dot/asthma-gene-expression/tree/main/results/2026-12-15-serpinb2-sensitivity
-- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
-
-## Slide 6 — Corticosteroid response
-
-3:15–4:10. I considered medication as another possible factor. Using a separate published corticosteroid trial, we compared paired changes in expression between 19 fluticasone and 13 placebo participants. The mean changes were minus 1.324 and plus 0.208 log-two units. The difference was minus 1.532, with an interval below zero. This reproduces the molecular direction reported in the same trial. However, our paired table lacks linked individual clinical outcomes. Lower expression is not proof of symptom improvement and does not predict who benefits from steroids.
+2:00–2:30. I kept all 38 records and ranked both variables. We subtracted each severity group’s mean rank from each observation. Correlation weakened by 0.226, from minus 0.536 to minus 0.310. The centered interval includes zero. This removes group mean rank differences, not all confounding.
 
 **Sources**
 
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/results/2026-12-01-serpinb2/severity-check.md
+
+## Slide 8 — Fluticasone reduced the expression signal
+
+2:30–3:10. Since medication might explain part of the pattern, we analyzed a separate trial. After one week, the fluticasone group’s mean expression change was minus 1.324, compared with plus 0.208 for placebo. The difference was minus 1.532 log-two units, with an interval below zero. This reproduces a molecular response already reported in the same trial, but we could not link each patient’s expression change to ACQ or FEV1.
+
+**Sources**
+
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
 - https://github.com/chunspringbom-dot/asthma-gene-expression/tree/main/results/2026-12-02-gse4302-serpinb2
 - https://doi.org/10.1073/pnas.0707413104
+
+## Slide 9 — Attenuation survives every single deletion
+
+3:10–3:35. I asked if one unusual patient could drive the attenuation. We omitted each record once and recalculated the analysis. All 38 omissions retained attenuation, although the size varied. This is robustness within this sample, not external replication or a confidence interval.
+
+**Sources**
+
 - https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://github.com/chunspringbom-dot/asthma-gene-expression/tree/main/results/2026-12-15-serpinb2-sensitivity
 
-## Slide 7 — Conclusion and future research
+## Slide 10 — Conclusion: SERPINB2 remains a candidate
 
-4:10–5:00. I learned that a result can change when we consider the composition of a dataset, and even a stable result has limitations. SERPINB2 remains a candidate, not a validated predictive biomarker. Next, I want to reproduce the work independently, compare other genes and test whether longitudinal expression and linked clinical outcomes can improve our understanding of asthma subtypes and treatment response. I directed the questions, hypotheses and interpretation with guidance, while AI assisted with coding, calculations, figures and drafting. The most important lesson was to question results rather than simply accept them. Thank you.
+3:35–4:00. The data support two findings: the clinical association depends on how the data are grouped, and SERPINB2 expression responds to fluticasone in this trial. I now describe SERPINB2 as a candidate, rather than as a validated clinical biomarker.
+
+**Sources**
+
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/research/student-investigations/2026-12-16-student-annotations.md
+
+## Slide 11 — Limitations
+
+4:00–4:30. The cohorts differ in tissue and eligibility. Severity and steroid use overlap, and the estimates remain uncertain despite the sensitivity check. The trial supports an expression response, but cannot establish a predictive biomarker because our table lacks linked clinical outcomes. My candidate selection was also exploratory.
+
+**Sources**
+
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
+- https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/research/student-investigations/2026-12-16-student-annotations.md
+
+## Slide 12 — Future research: towards precision medicine
+
+4:30–5:00. I want to independently reproduce the analysis, compare other candidate genes and test longitudinal expression against clinical outcomes such as exacerbations. My long-term goal is molecular patient classification that supports more precise treatment. I directed the questions and interpretation, while AI helped implement calculations and prepare documentation. Thank you.
 
 **Sources**
 
