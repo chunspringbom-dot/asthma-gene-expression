@@ -10,7 +10,7 @@ A paper on an asthma-associated inflammatory pattern in people with COPD drew th
 
 On November 25, the student narrowed the question further. Do people with similar asthma symptoms also show similar airway inflammation? Ranking differences across diseases or evaluating clinicians' judgments would require other kinds of evidence. Public asthma records paired an Asthma Control Questionnaire (ACQ) score with airway gene expression for individual patients, making it possible to examine those two measurements together. [Question and rationale](../research/student-investigations/2026-11-25-classification-question.md)
 
-In December, the project focused on one candidate gene, SERPINB2. The first question was whether its association with recent asthma control persisted after accounting for recorded severity. A separate trial supplied data for a second question. How did expression change after inhaled fluticasone compared with placebo? [Why SERPINB2 was selected](decisions/DECISION-2026-12-01-serpinb2.md)
+On December 1, the student selected SERPINB2 after seeing initial candidate correlations. This exploratory choice was not preregistered. The analysis measured rank association across the ACQ range. The ACQ 2.0 examples illustrated the original question, and no separate within-bin variability analysis followed. The student expected higher expression with poorer control. The unexpected negative correlation prompted checks of severity and corticosteroid exposure as possible influences. A separate trial supplied data for a second question. How did expression change after inhaled fluticasone compared with placebo? [Why SERPINB2 was selected](decisions/DECISION-2026-12-01-serpinb2.md)
 
 ## What the analyses showed
 

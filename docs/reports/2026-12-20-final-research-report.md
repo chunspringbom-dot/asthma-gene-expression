@@ -19,6 +19,8 @@ Patients who share an asthma diagnosis may have different molecular characterist
 
 ### 1.1 October: From reading a paper to questioning disease classification
 
+The student’s guiding question was whether differences in gene expression could help explain clinical differences among people with the same diagnosis. That question took shape over time.
+
 The initial project considered comparing airway epithelial gene expression between asthma and healthy participants in GSE67472. The teacher-provided capstone framework emphasized evidence-based questions, reproducible analysis and honest limitations. At this point the student was learning asthma, biomarkers, statistics and GitHub; a dataset feasibility review was completed, but no GEO2R analysis was run.
 
 The anchor paper by Christenson et al. (2015) investigated whether asthma-associated type 2 inflammatory expression patterns also characterized a subgroup of people with COPD. Its findings raised a broader question: if patients have the same diagnostic label, do their underlying molecular characteristics necessarily match? The paper reported that a type 2 signature related to clinical and inflammatory features, rather than simply to a history of asthma.
@@ -39,6 +41,12 @@ On October 27, the student questioned whether repeating known findings was meani
 
 **Scientific qualification.** Molecular information may complement clinical classification rather than replace it. Expression is not equivalent to inherited genetic variation, and an expression association alone cannot identify a mechanism or justify a medication choice. The October decision corroborates the strategic change, not the exact date of the student's personal motivation.
 
+**Biological background from the literature**
+
+Type 2 inflammation is an immune response that can affect the airway lining. T helper 2 (Th2) cells produce IL-4, IL-5 and IL-13. Group 2 innate lymphoid cells (ILC2s) can release IL-5 and IL-13 in response to signals from the lining. IL-4 promotes IgE production, IL-5 supports eosinophil survival and IL-13 can increase mucus production and alter epithelial gene expression. See [Current concepts of severe asthma](https://pmc.ncbi.nlm.nih.gov/articles/PMC4922699/) and the [review of type 2 pathways](https://pmc.ncbi.nlm.nih.gov/articles/PMC8453334/).
+
+Woodruff et al. [2, 3] used epithelial expression of **POSTN** (periostin), **CLCA1** (chloride channel accessory 1) and **SERPINB2** (PAI-2) to characterize an IL-13-responsive pattern. Type 2-high and type 2-low describe stronger and weaker evidence of this immune pattern. Asthma severity describes the clinical burden and treatment required for control. Severe asthma can occur with either pattern. The capstone used recorded severity labels and did not assign inflammatory subtypes from one gene.
+
 ### 1.2 November: Narrowing the question
 
 The November 24 guided literature review examined Christenson (2015), Woodruff (2007, 2009) and Kuo (2017). Woodruff reported epithelial expression differences involving POSTN, CLCA1 and SERPINB2 and investigated corticosteroid responses; the later study described Th2-high and Th2-low asthma. Kuo described molecularly distinct subgroups in moderate-to-severe asthma. These studies differ in populations, tissues, endpoints and methods; some reuse earlier cohorts. They were not combined in a meta-analysis.
@@ -51,7 +59,7 @@ SERPINB2 (serpin family B member 2, also called PAI-2) was already known from as
 
 **Annotation 02 — student reasoning (AI-assisted synthesis).** The student recalled that SERPINB2 appeared more directionally consistent than other genes during initial exploration and therefore wanted to investigate it more deeply. This is a rationale for selection, not evidence that it was quantitatively the best candidate; a systematic comparison remains future work.
 
-The project then examined severity, corticosteroid exposure and cross-cohort comparability. On December 2 the same 38 samples were reanalyzed with severity-centered ranks, and a separate fluticasone trial was analyzed. On December 15 single-record robustness was tested; on December 16 the committed tables were independently recalculated with AI assistance. By December 18 guided annotations 01–07 were complete. This report integrates those results in their research progression rather than presenting the final question as if it had been fixed before looking at data.
+The student expected higher inflammation-related expression to accompany poorer control (higher ACQ). Across 38 GSE89809 records the pooled Spearman correlation went in the opposite direction (ρ = −0.536). This prompted closer examination of severity and corticosteroid exposure as possible influences. The data could not isolate their effects. On December 2 the same 38 samples were reanalyzed with severity-centered ranks, and a separate fluticasone trial was analyzed. On December 15 single-record robustness was tested; on December 16 the committed tables were independently recalculated with AI assistance. By December 18 guided annotations 01–07 were complete. This report integrates those results in their research progression rather than presenting the final question as if it had been fixed before looking at data.
 
 | Milestone | Documented output |
 |---|---|
@@ -63,6 +71,8 @@ The project then examined severity, corticosteroid exposure and cross-cohort com
 | Dec 20 | Final report integrating the committed evidence |
 
 ## 2. Research questions and design
+
+**From the November 25 question to the analysis.** The [November decision](../decisions/DECISION-2026-11-25-asthma-control.md) proposed a predefined type 2 score and asked both how closely it tracked ACQ and how much expression varied at similar ACQ. The [December 1 decision](../decisions/DECISION-2026-12-01-serpinb2.md) followed initial candidate exploration. The resulting single-gene analysis measured rank association across the full ACQ range. A correlation describes whether higher scores tend to accompany higher or lower expression. It does not measure the spread of expression at a fixed score. ACQ 2.0 cases were illustrations only. No separate within-ACQ-bin variability analysis was performed.
 
 **Primary question.** How consistently does airway SERPINB2 expression track recent asthma control across available cohorts, and how does the association change after considering recorded severity and corticosteroid exposure?
 
