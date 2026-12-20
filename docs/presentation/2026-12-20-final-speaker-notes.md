@@ -13,7 +13,7 @@ Revised 15-slide presentation, five-minute target. English draft incorporating t
 - https://github.com/chunspringbom-dot/asthma-gene-expression/blob/main/docs/reports/2026-12-20-final-research-report.md
 AI-generated conceptual bronchial airway illustration; artistic representation, not an actual patient or documentary photo.
 
-## Slide 2 — I started knowing almost nothing
+## Slide 2 — Starting from scratch
 
 0:15–0:30. At first I did not know how to conduct professional research. I was unfamiliar with scientific papers, using GPT effectively, and even what GitHub was. I spent a lot of time trying to find a direction.
 
