@@ -34,6 +34,7 @@ This is an **event timeline**, not a list of claimed scientific achievements. Ea
 
 | **2026-12-20** | Prepared the AI-assisted final English research report, incorporating committed analyses, student annotation synthesis and proposed future investigations; no new analysis. | [Final report](reports/2026-12-20-final-research-report.md) | Report prepared; student review, slides, rehearsal and formal submission pending. |
 | **2026-12-20** | Aligned the narrative with the November 25 and December 1 decisions. Distinguished full-range correlation from the original question about variation at similar ACQ. | [Report §§1–2](reports/2026-12-20-final-research-report.md), [17-slide HTML](presentation/serpinb2-presentation.html), [notes](presentation/2026-12-20-final-speaker-notes.md), research story and README | Documentation only. The six-slide HTML remains in Git history. Original decisions, student edits in Google Slides and analysis outputs remain unchanged. |
+| **2026-12-21** | Updated the 33-slide classroom presentation's English speaker notes, including introductions to ACQ, gene expression, type 2 inflammation and correlation, as well as interpretation and limitations. Linked the live deck in the repository. | [Final speaker notes](presentation/2026-12-21-final-speaker-notes.md), [README](../README.md#final-presentation-materials) | Presentation documentation updated; no new analysis or validation claimed |
 
 ## November 4, 2026 — Asthma-only roadmap correction
 
