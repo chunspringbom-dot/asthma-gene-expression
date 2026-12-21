@@ -2,7 +2,7 @@
 
 Chanyoung Kang | DICS Grade 11 Capstone | December 22, 2026
 
-Updated December 21, 2026, to match the 33-slide [Google Slides presentation](https://docs.google.com/presentation/d/1D1hjEZ8p7aCiWpxMNN7dimzxu04UlQX0Y_q-XvBxSrY/edit). The script is an AI-assisted preparation aid for the student's own delivery. Approx. 1442 spoken words; allow additional time for transitions and figures. The December 20 notes remain the historical 17-slide HTML draft.
+Updated December 21, 2026, to match the 34-slide [Google Slides presentation](https://docs.google.com/presentation/d/1D1hjEZ8p7aCiWpxMNN7dimzxu04UlQX0Y_q-XvBxSrY/edit). The script is an AI-assisted preparation aid for the student's own delivery. Approximately 1,470 spoken words; allow additional time for transitions and figures. The December 20 notes remain the historical 17-slide HTML draft.
 
 ## Evidence
 
@@ -144,3 +144,6 @@ Ultimately, I want to know whether molecular information could help clinicians c
 
 This semester, I learned that clinical control and molecular activity may not move together in a simple way. SERPINB2 expression decreased with fluticasone relative to placebo in the reanalyzed trial. However, clinical improvement and treatment prediction remain unverified in our analysis. This brings me back to my original question: one disease can involve different biological characteristics. Thank you.
 
+## Slide 34 — Thank You
+
+Thank you for listening. The QR code links to my research repository, where you can find the report, analysis code and results. I welcome your questions.
